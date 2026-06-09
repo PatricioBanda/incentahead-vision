@@ -1,0 +1,5426 @@
+{
+  "root": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares",
+  "generated_at": "2026-06-08T19:27:36",
+  "company_count": 39,
+  "groups": {
+    "agix_like_execucao_sheet | pedidos=13 | pessoal=True | mov=True | top=False": [
+      "03_Agix"
+    ],
+    "unknown | pedidos=9 | pessoal=True | mov=True | top=False": [
+      "04_Amberfragment"
+    ],
+    "executed_investments_sheet | pedidos=15 | pessoal=True | mov=True | top=False": [
+      "05_AMCubed"
+    ],
+    "unknown | pedidos=0 | pessoal=False | mov=False | top=True": [
+      "0_Análises",
+      "0_Não Acompanhamos"
+    ],
+    "unknown | pedidos=0 | pessoal=False | mov=True | top=True": [
+      "0_Base"
+    ],
+    "executed_investments_sheet | pedidos=8 | pessoal=True | mov=True | top=False": [
+      "10_Campotec",
+      "58_Sival"
+    ],
+    "agix_like_execucao_sheet | pedidos=7 | pessoal=True | mov=True | top=False": [
+      "18_Dream For IT",
+      "73_Vidrimolde"
+    ],
+    "executed_investments_sheet | pedidos=7 | pessoal=True | mov=True | top=False": [
+      "19_Dreamplas",
+      "37_LCR",
+      "39_Mendes&Rodrigues",
+      "40_MendesInov",
+      "59_Sofamóvel",
+      "65_Termolab"
+    ],
+    "unknown | pedidos=5 | pessoal=False | mov=False | top=False": [
+      "25_Farmi"
+    ],
+    "unknown | pedidos=4 | pessoal=True | mov=True | top=False": [
+      "26_Betãotech"
+    ],
+    "unknown | pedidos=4 | pessoal=True | mov=False | top=False": [
+      "27_Gameiros"
+    ],
+    "agix_like_execucao_sheet | pedidos=9 | pessoal=True | mov=True | top=False": [
+      "28_Glarevision",
+      "41_Moldetipo",
+      "62_Takenet",
+      "74_Plácido Roque"
+    ],
+    "agix_like_execucao_sheet | pedidos=11 | pessoal=True | mov=True | top=False": [
+      "30_Hlink",
+      "55_PTScience",
+      "57_Setwin"
+    ],
+    "agix_like_execucao_sheet | pedidos=8 | pessoal=True | mov=True | top=False": [
+      "31_HRV",
+      "34_Intermolde",
+      "79_MVC"
+    ],
+    "executed_investments_sheet | pedidos=6 | pessoal=True | mov=False | top=False": [
+      "32_Icercal"
+    ],
+    "executed_investments_sheet | pedidos=9 | pessoal=True | mov=True | top=False": [
+      "46_NM3D"
+    ],
+    "unknown | pedidos=16 | pessoal=True | mov=True | top=False": [
+      "48_Periplast"
+    ],
+    "unknown | pedidos=14 | pessoal=True | mov=True | top=False": [
+      "50_Poço"
+    ],
+    "agix_like_execucao_sheet | pedidos=5 | pessoal=True | mov=True | top=False": [
+      "54_Pronum"
+    ],
+    "agix_like_execucao_sheet | pedidos=10 | pessoal=True | mov=True | top=False": [
+      "56_ScalesOcean",
+      "72_Wiseware"
+    ],
+    "unknown | pedidos=10 | pessoal=True | mov=True | top=False": [
+      "60_Sorgila"
+    ],
+    "agix_like_execucao_sheet | pedidos=6 | pessoal=True | mov=True | top=False": [
+      "68_Vidromecânica",
+      "70_VOID"
+    ]
+  },
+  "companies": [
+    {
+      "company_folder": "03_Agix",
+      "mapa_file": "03_Mapa Imputação_Inov.AM_Agix.xlsx",
+      "exec_file": "03_Execução_Inov.AM_Agix.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP1",
+        "Mapa de horas_WP9",
+        "Mapa de horas_WP19",
+        "Mapa de horas_WP20",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa Investimentos",
+        "Execução",
+        "Recebimentos AGIX",
+        "Faturas Imputadas"
+      ],
+      "pedido_count": 13,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP10",
+        "PP11",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP10": {
+          "folder": "10. PTRI nº10 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP11": {
+          "folder": "11. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_v0.xlsx",
+            "fpp_movimentos_v1.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (set-2024)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (mar-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI nº9 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 10,
+      "movement_file_count": 11,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 10
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 7,
+        "fpp_movimentos_v0.xlsx": 1,
+        "fpp_movimentos_v1.xlsx": 1,
+        "fpp_movimentos_v3.xlsx": 1,
+        "fpp_movimentos_.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "10. PTRI nº10 (mar-2026)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (set-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (mar-2025)\\fpp_idt_pessoal.xlsx",
+        "7. PTRI nº7 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "8. PTRI nº8 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "9. PTRI nº9 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "10. PTRI nº10 (mar-2026)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos_v0.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos_v1.xlsx",
+        "4. PTRI nº4 (set-2024)\\0. Documentos Base\\fpp_movimentos_v3.xlsx",
+        "4. PTRI nº4 (set-2024)\\fpp_movimentos_.xlsx",
+        "5. PTRI nº5 (dez-2024)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (mar-2025)\\fpp_movimentos.xlsx",
+        "7. PTRI nº7 (jun-2025)\\fpp_movimentos.xlsx",
+        "8. PTRI nº8 (set-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "04_Amberfragment",
+      "mapa_file": "04_Mapa Imputação_Inov.AM_Amberfragment.xlsx",
+      "exec_file": "04_Execução_Inov.AM_Amberfragment.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Exec. Financeira",
+        "Alterações_RH",
+        "Mapa de horas_WP15",
+        "FTE"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos_Executados",
+        "Recebimentos",
+        "Faturas",
+        "IPCTN"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (mar-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 7,
+      "movement_file_count": 6,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_vf.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 6
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_vf.xlsx": 1,
+        "fpp_movimentos.xlsx": 5
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2025)\\1. Amostra\\1.6 Mapas Consola PRR\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2025)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2024)\\fpp_movimentos_vf.xlsx",
+        "3. PTRI nº3 (mar-2025)\\1. Amostra\\1.6 Mapas Consola PRR\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (mar-2025)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2025)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (set-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "05_AMCubed",
+      "mapa_file": "05_Mapa Imputação_Inov.AM_AMCubed.xlsx",
+      "exec_file": "05_Inov.AM_AMCubed_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "Mapa de horas_WP14",
+        "Mapa de horas_WP16",
+        "Mapa de horas_WP17",
+        "Mapa de horas_WP18",
+        "Mapa de horas_WP19",
+        "Mapa de horas_WP21",
+        "Exec. Financeira",
+        "FTE",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados",
+        "Inv. Executados Reprogramação",
+        "Recebimentos",
+        "Faturas Imputadas"
+      ],
+      "pedido_count": 15,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP10",
+        "PP11",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 3,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP10": {
+          "folder": "10. PTRI nº10 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP11": {
+          "folder": "11. PTRI nº11",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (nov-2023)",
+          "pessoal_count": 2,
+          "movement_count": 9,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP2.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 8,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (set-2024)",
+          "pessoal_count": 3,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_VF.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_VF.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (mar-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (jun-2025)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI nº9 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 18,
+      "movement_file_count": 29,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal - anotado.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 13,
+        "fpp_idt_pessoal_v1_12-2023.xlsx": 1,
+        "fpp_idt_pessoal_vf.xlsx": 3
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_anotado.xlsx": 1,
+        "fpp_movimentos.xlsx": 10,
+        "fpp_movimentos_v2.xlsx": 1,
+        "fpp_movimentos_wp11.xlsx": 2,
+        "fpp_movimentos_wp16.xlsx": 2,
+        "fpp_movimentos_wp17.xlsx": 2,
+        "fpp_movimentos_wp18.xlsx": 2,
+        "fpp_movimentos_wp19.xlsx": 2,
+        "fpp_movimentos_wp21.xlsx": 2,
+        "fpp_movimentos_pp2.xlsx": 1,
+        "fpp_movimentos_ft hidromarinha_o.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 3
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\0. Documentos Base\\fpp_idt_pessoal - ANOTADO.xlsx",
+        "1. PTRI nº1 (jun-2023)\\1. Amostra\\0.3 Ficheiros Consola PRR_ROC\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "10. PTRI nº10 (mar-2026)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_idt_pessoal_v1_12-2023.xlsx",
+        "2. PTRI nº2 (nov-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (set-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (set-2024)\\0. Documentos Base\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (set-2024)\\fpp_idt_pessoal_VF.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\0. Documentos Base\\fpp_movimentos_ANOTADO.xlsx",
+        "1. PTRI nº1 (jun-2023)\\1. Amostra\\0.3 Ficheiros Consola PRR_ROC\\fpp_movimentos.xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "10. PTRI nº10 (mar-2026)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos_v2.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos_WP11.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos_WP16.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos_WP17.xlsx",
+        "2. PTRI nº2 (nov-2023)\\0. Documentos Base\\AMCubed_PP2_fpp_movimentos\\fpp_movimentos_WP18.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "0_Análises",
+      "mapa_file": null,
+      "exec_file": null,
+      "mapa_sheets": [],
+      "exec_sheets": [],
+      "pedido_count": 0,
+      "pedido_keys": [],
+      "pedido_presence": {},
+      "pessoal_file_count": 0,
+      "movement_file_count": 0,
+      "pessoal_name_patterns": {},
+      "movement_name_patterns": {},
+      "sample_pessoal_files": [],
+      "sample_movement_files": [],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": false,
+        "has_execucao": false,
+        "has_pessoal": false,
+        "has_movimentos": false,
+        "top_level_pedido_files": true
+      }
+    },
+    {
+      "company_folder": "0_Base",
+      "mapa_file": null,
+      "exec_file": null,
+      "mapa_sheets": [],
+      "exec_sheets": [],
+      "pedido_count": 0,
+      "pedido_keys": [],
+      "pedido_presence": {},
+      "pessoal_file_count": 0,
+      "movement_file_count": 2,
+      "pessoal_name_patterns": {},
+      "movement_name_patterns": {
+        "fpp_movimentos teste leasing.xlsx": 1,
+        "fpp_movimentos teste multiplos pagamentos.xlsx": 1
+      },
+      "sample_pessoal_files": [],
+      "sample_movement_files": [
+        "fpp_movimentos teste leasing.xlsx",
+        "fpp_movimentos teste multiplos pagamentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": false,
+        "has_execucao": false,
+        "has_pessoal": false,
+        "has_movimentos": true,
+        "top_level_pedido_files": true
+      }
+    },
+    {
+      "company_folder": "0_Não Acompanhamos",
+      "mapa_file": null,
+      "exec_file": null,
+      "mapa_sheets": [],
+      "exec_sheets": [],
+      "pedido_count": 0,
+      "pedido_keys": [],
+      "pedido_presence": {},
+      "pessoal_file_count": 0,
+      "movement_file_count": 0,
+      "pessoal_name_patterns": {},
+      "movement_name_patterns": {},
+      "sample_pessoal_files": [],
+      "sample_movement_files": [],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": false,
+        "has_execucao": false,
+        "has_pessoal": false,
+        "has_movimentos": false,
+        "top_level_pedido_files": true
+      }
+    },
+    {
+      "company_folder": "10_Campotec",
+      "mapa_file": "10_Mapa Imputação_Inov.AM_Campotec.xlsx",
+      "exec_file": "10_Execução_Inov.AM_Campotec.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "FTE",
+        "Mapa de horas_WP21",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Inv. Executados Reprogramação",
+        "Recebimentos",
+        "Faturas",
+        "RH"
+      ],
+      "pedido_count": 8,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos1.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 8,
+      "movement_file_count": 3,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_v1.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 6,
+        "fpp_idt_pessoal_vf.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos1.xlsx": 1,
+        "fpp_movimentos.xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\0. Documentos Base\\fpp_idt_pessoal_v1.xlsx",
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.5 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_movimentos1.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.5 Mapas Consola\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "18_Dream For IT",
+      "mapa_file": "18_Mapa Imputação_Inov.AM_Dream For IT_v2.xlsx",
+      "exec_file": "18_Execução_Inov.AM_Dream For IT.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "RH",
+        "Investimentos",
+        "Faturas",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "Mapa de horas_WP15",
+        "Exec. Financeira",
+        "FTE",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos_DFIT",
+        "Folha1",
+        "Folha2"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal1.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos1.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jul-2024)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (ago-2025)",
+          "pessoal_count": 1,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx",
+            "fpp_movimentos3.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI n.º4 (fev-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRF n.º5",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 6,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal1.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 4,
+        "fpp_idt_pessoal_18.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos1.xlsx": 1,
+        "fpp_movimentos.xlsx": 5,
+        "fpp_movimentos3.xlsx": 1,
+        "fpp_movimentos (ana).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal1.xlsx",
+        "2. PTRI nº2 (jul-2024)\\0. Documentos Base\\Documentação\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jul-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2025)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI n.º4 (fev-2026)\\fpp_idt_pessoal.xlsx",
+        "Amostra RH\\fpp_idt_pessoal_18.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos1.xlsx",
+        "2. PTRI nº2 (jul-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (ago-2025)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (ago-2025)\\fpp_movimentos3.xlsx",
+        "3. PTRI nº3 (ago-2025)\\Investimentos\\fpp_movimentos.xlsx",
+        "4. PTRI n.º4 (fev-2026)\\fpp_movimentos.xlsx",
+        "Amostra faturas\\fpp_movimentos.xlsx",
+        "fpp_movimentos (Ana).xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "19_Dreamplas",
+      "mapa_file": "19_Mapa Imputação_Inov.AM_Dreamplas.xlsx",
+      "exec_file": "19_Inov.AM_Dreamplas_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Inv. Executados  Reprogramação",
+        "Recebimentos",
+        "Faturas"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP1.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP2.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP3.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "FPP_Movimentos_PP4.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5",
+          "pessoal_count": 0,
+          "movement_count": 1,
+          "top_level_pessoal": [],
+          "top_level_movements": [
+            "fpp_movimentos_PP5_IAM.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 7,
+      "movement_file_count": 6,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 6,
+        "fpp_idt_pessoal_val..xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_pp1.xlsx": 1,
+        "fpp_movimentos_pp2.xlsx": 1,
+        "fpp_movimentos_pp3.xlsx": 1,
+        "fpp_movimentos_pp4.xlsx": 2,
+        "fpp_movimentos_pp5_iam.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (dez-2023)\\0. Documentos Base\\fpp_idt_pessoal_Val..xlsx",
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2025)\\1.Amostra\\1.5 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_movimentos_PP1.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_movimentos_PP2.xlsx",
+        "3. PTRI nº3 (set-2025)\\fpp_movimentos_PP3.xlsx",
+        "4. PTRI nº4 (dez-2025)\\1.Amostra\\1.5 Mapas Consola\\fpp_movimentos_PP4.xlsx",
+        "4. PTRI nº4 (dez-2025)\\FPP_Movimentos_PP4.xlsx",
+        "5. PTRI nº5\\fpp_movimentos_PP5_IAM.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "25_Farmi",
+      "mapa_file": "25_Mapa Imputação_Inov.AM_Farmi.xlsx",
+      "exec_file": null,
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de Investimentos",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [],
+      "pedido_count": 5,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 0,
+      "movement_file_count": 0,
+      "pessoal_name_patterns": {},
+      "movement_name_patterns": {},
+      "sample_pessoal_files": [],
+      "sample_movement_files": [],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": false,
+        "has_pessoal": false,
+        "has_movimentos": false,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "26_Betãotech",
+      "mapa_file": "26_Mapa Imputação_Inov.AM_FMM&G.xlsx",
+      "exec_file": "26_Execução_InovAM_Betaotech.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP19",
+        "TRL 3-4",
+        "TRL 5-9",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Investimentos"
+      ],
+      "pedido_count": 4,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (mar - 25)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (4).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (4).xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (20).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (22).xlsx",
+            "fpp_movimentos (4).xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 3,
+      "movement_file_count": 4,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal (2).xlsx": 1,
+        "fpp_idt_pessoal (4).xlsx": 1,
+        "fpp_idt_pessoal (20).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos (3).xlsx": 1,
+        "fpp_movimentos (4).xlsx": 2,
+        "fpp_movimentos (22).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (mar - 25)\\1. Amostra\\1.1 Comprovantes\\fpp_idt_pessoal (2).xlsx",
+        "1. PTRI nº1 (mar - 25)\\fpp_idt_pessoal (4).xlsx",
+        "2. PTRI nº2 (dez-2025)\\fpp_idt_pessoal (20).xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (mar - 25)\\1. Amostra\\1.1 Comprovantes\\fpp_movimentos (3).xlsx",
+        "1. PTRI nº1 (mar - 25)\\fpp_movimentos (4).xlsx",
+        "2. PTRI nº2 (dez-2025)\\fpp_movimentos (22).xlsx",
+        "2. PTRI nº2 (dez-2025)\\fpp_movimentos (4).xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "27_Gameiros",
+      "mapa_file": "27_Mapa Imputação_Inov.AM_Gameiros.xlsx",
+      "exec_file": null,
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP14",
+        "Mapa de horas_WP15",
+        "FTE",
+        "Exec. Financeira",
+        "Execução",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [],
+      "pedido_count": 4,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2024)",
+          "pessoal_count": 3,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (8).xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI n.º2 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (13).xlsx"
+          ],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 0,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_pp1 (dez-2023).xlsx": 1,
+        "fpp_idt_pessoal2.xlsx": 1,
+        "fpp_idt_pessoal (8).xlsx": 1,
+        "fpp_idt_pessoal (13).xlsx": 2
+      },
+      "movement_name_patterns": {},
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2024)\\0. Antigo\\fpp_idt_pessoal_PP1 (dez-2023).xlsx",
+        "1. PTRI nº1 (dez-2024)\\1. Amostra\\fpp_idt_pessoal2.xlsx",
+        "1. PTRI nº1 (dez-2024)\\fpp_idt_pessoal (8).xlsx",
+        "2. PTRI n.º2 (dez-2025)\\Amostra\\fpp_idt_pessoal (13).xlsx",
+        "2. PTRI n.º2 (dez-2025)\\fpp_idt_pessoal (13).xlsx"
+      ],
+      "sample_movement_files": [],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": false,
+        "has_pessoal": true,
+        "has_movimentos": false,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "28_Glarevision",
+      "mapa_file": "28_Mapa Imputação_Inov.AM_Glarevision.xlsx",
+      "exec_file": "28_Execução_Inov.AM_Glarevision.xlsx",
+      "mapa_sheets": [],
+      "exec_sheets": [
+        "Execução",
+        "PP4"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "1. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "1. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "1. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal1.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos1.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "1. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "1. PTRI nº6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "1. PTRI nº7 (mar-2026)",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 6,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5,
+        "fpp_idt_pessoal1.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 7,
+        "fpp_movimentos1.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº3 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº4 (dez-2024)\\fpp_idt_pessoal1.xlsx",
+        "1. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "1. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "1. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "1. PTRI nº3 (jun-2024)\\fpp_movimentos.xlsx",
+        "1. PTRI nº4 (dez-2024)\\0. Documentos Base\\Documentação\\fpp_movimentos.xlsx",
+        "1. PTRI nº4 (dez-2024)\\fpp_movimentos1.xlsx",
+        "1. PTRI nº5 (jun-2025)\\fpp_movimentos.xlsx",
+        "1. PTRI nº6 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "30_Hlink",
+      "mapa_file": "30_Mapa Imputação_Inov.AM_Hlink.xlsx",
+      "exec_file": "30_Execução_Inov.AM_Hlink.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP22",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa Investimentos",
+        "Execução",
+        "Faturas Imputadas",
+        "Recebimentos HLINK"
+      ],
+      "pedido_count": 11,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx",
+            "fpp_idt_pessoal_v2.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (set-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos3.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (mai-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP7.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 10,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 9,
+        "fpp_idt_pessoal_v2.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos3.xlsx": 1,
+        "fpp_movimentos.xlsx": 6,
+        "fpp_movimentos_pp7.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal_v2.xlsx",
+        "3. PTRI nº3 (set-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\1. Amostra\\0. Ficheiros PP\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (mai-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "7. PTRI nº7 (dez-2025)\\fpp_idt_pessoal.xlsx",
+        "8. PTRI nº8 (mar-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "3. PTRI nº3 (set-2024)\\fpp_movimentos3.xlsx",
+        "4. PTRI nº4 (dez-2024)\\1. Amostra\\0. Ficheiros PP\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (dez-2024)\\ROC\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (mai-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_movimentos.xlsx",
+        "7. PTRI nº7 (dez-2025)\\fpp_movimentos_PP7.xlsx",
+        "8. PTRI nº8 (mar-2026)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "31_HRV",
+      "mapa_file": "31_Mapa Imputação_Inov.AM_HRV.xlsx",
+      "exec_file": "31_Execução_Inov.AM_HRV.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa Investimento",
+        "Execução",
+        "Faturas Imputadas",
+        "Recebimentos HRV"
+      ],
+      "pedido_count": 8,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (ago-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 7,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 5,
+        "fpp_movimentos_va.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (ago-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (mar-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "2. PTRI nº2 (jun-2024)\\0. Documentos Base\\Consola\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\0. Documentos Base\\fpp_movimentos_VA.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos_vf.xlsx",
+        "4. PTRI nº4 (ago-2025)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (mar-2026)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "32_Icercal",
+      "mapa_file": "32_Mapa Imputação_Inov.AM_Icercal.xlsx",
+      "exec_file": "32_Mapa Execução_Inov.AM_Icercal.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Recebimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP17",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Investimentos Executados ",
+        "Inv. Executados Reprogramação",
+        "Recebimentos"
+      ],
+      "pedido_count": 6,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (set-2023)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 0,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5
+      },
+      "movement_name_patterns": {},
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (set-2023)\\1. Amostra\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\1. Amostra\\1.5 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": false,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "34_Intermolde",
+      "mapa_file": "34_Mapa Imputação_Inov.AM_Intermolde.xlsx",
+      "exec_file": "34_Execução_Inov.AM_Intermolde.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP9",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos_Intermolde"
+      ],
+      "pedido_count": 8,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mai-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal2.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos2.1.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos3.9.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI N.º4 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal2.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI n.º6 (jun-2026)",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 7,
+      "movement_file_count": 7,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5,
+        "fpp_idt_pessoal2.xlsx": 2
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 4,
+        "fpp_movimentos2.1.xlsx": 1,
+        "fpp_movimentos3.1.xlsx": 1,
+        "fpp_movimentos3.9.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mai-2024)\\fpp_idt_pessoal2.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI N.º4 (jun-2025)\\fpp_idt_pessoal2.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_idt_pessoal.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mai-2024)\\fpp_movimentos2.1.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_movimentos3.1.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos3.9.xlsx",
+        "4. PTRI N.º4 (jun-2025)\\fpp_movimentos.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_movimentos.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "37_LCR",
+      "mapa_file": "37_Mapa Imputação_Inov.AM_LCR.xlsx",
+      "exec_file": "37_Execução_Inov.AM_LCR.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP5",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP12",
+        "Mapa de horas_WP13",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Investimentos",
+        "Investimentos Executados ",
+        "Inv. Executados Reprogramação",
+        "Recebimentos",
+        "Faturas"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 4,
+      "movement_file_count": 4,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 4
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_.xlsx": 1,
+        "fpp_movimentos.xlsx": 3
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (set-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_movimentos_.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2025)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (set-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "39_Mendes&Rodrigues",
+      "mapa_file": "39_Mapa Imputação_Inov.AM_M&R.xlsx",
+      "exec_file": "39_Execução_Inov.AM_M&R.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "Investimentos_Proposta_Previsão",
+        "RH",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Folha1",
+        "Investimentos Executados ",
+        "Faturas Imputadas",
+        "Recebimentos_Mendes&amp; Rodrigues",
+        "IPCTN 2024"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (set-2023)",
+          "pessoal_count": 3,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal1.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (fev-2024)",
+          "pessoal_count": 2,
+          "movement_count": 10,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal2.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (ago-2024)",
+          "pessoal_count": 2,
+          "movement_count": 4,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos4.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (ago-2025)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx",
+            "fpp_movimentos2.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 0,
+          "movement_count": 1,
+          "top_level_pessoal": [],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 8,
+      "movement_file_count": 19,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5,
+        "fpp_idt_pessoal1.xlsx": 1,
+        "fpp_idt_pessoal2.xlsx": 1,
+        "fpp_idt_pessoal_vf.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos (1).xlsx": 1,
+        "fpp_movimentos.xlsx": 6,
+        "fpp_movimentos_21-06.xlsx": 1,
+        "fpp_movimentos_anterior.xlsx": 1,
+        "fpp_movimentos_m&r_29-07-2024.xlsx": 1,
+        "fpp_movimentos_notas credito.xlsx": 1,
+        "fpp_movimentos_v3.xlsx": 1,
+        "fpp_movimentos_v4_m&r.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 1,
+        "fpp_movimentos_vf_m&r.xlsx": 1,
+        "fpp_movimentos_.xlsx": 1,
+        "fpp_movimentos_fornecedores.xlsx": 1,
+        "fpp_movimentos4.xlsx": 1,
+        "fpp_movimentos2.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (set-2023)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (set-2023)\\1. Amostra M&R\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_idt_pessoal1.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (fev-2024)\\fpp_idt_pessoal2.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (ago-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (set-2023)\\0. Documentos Base\\FT\\fpp_movimentos (1).xlsx",
+        "1. PTRI nº1 (set-2023)\\1. Amostra M&R\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_21-06.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_Anterior.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_M&R_29-07-2024.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_Notas Credito.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_v3.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_v4_M&R.xlsx",
+        "2. PTRI nº2 (fev-2024)\\0. Documentos Base\\fpp_movimentos_vf.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "40_MendesInov",
+      "mapa_file": "40_Mapa Imputação_Inov.AM_MendesInov.xlsx",
+      "exec_file": "40_Execução_Inov.AM_MendesInov.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "Recebimentos_MendesINOV"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mar-2024)",
+          "pessoal_count": 6,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos2.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (ago-2024)",
+          "pessoal_count": 4,
+          "movement_count": 8,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_MendesInov_VF.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (ago-2025)",
+          "pessoal_count": 0,
+          "movement_count": 1,
+          "top_level_pessoal": [],
+          "top_level_movements": [
+            "fpp_movimentos (11).xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 12,
+      "movement_file_count": 11,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 4,
+        "fpp_idt_pessoal_ nota.xlsx": 1,
+        "fpp_idt_pessoal_correto.xlsx": 1,
+        "fpp_idt_pessoal_pp2_auxiliar.xlsx": 1,
+        "fpp_idt_pessoal_v1.xlsx": 1,
+        "fpp_idt_pessoal_mendesinov_vf.xlsx": 2,
+        "fpp_idt_pessoal_vf.xlsx": 1,
+        "fpp_idt_pessoal (8).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 2,
+        "fpp_movimentos2.xlsx": 1,
+        "fpp_movimentos_ft_ainda não imputadas.xlsx": 1,
+        "fpp_movimentos_medesinov_vf.xlsx": 1,
+        "fpp_movimentos_medesinov_vf1.xlsx": 1,
+        "fpp_movimentos_mendesinov_23-10-2024.xlsx": 1,
+        "fpp_movimentos_mendesinov_29-10-2024.xlsx": 1,
+        "fpp_movimentos_pp3.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 1,
+        "fpp_movimentos (11).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal_ nota.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal_correto.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal_PP2_Auxiliar.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal_V1.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_idt_pessoal_MendesInov_VF.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_idt_pessoal_VF.xlsx"
+      ],
+      "sample_movement_files": [
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_movimentos2.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\Faturas\\fpp_movimentos_FT_ainda não imputadas.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_MedesInov_VF.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_MedesInov_VF1.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_MendesInov_23-10-2024.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_MendesInov_29-10-2024.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_PP3.xlsx",
+        "3. PTRI nº3 (ago-2024)\\0. Documentos Base\\fpp_movimentos_VF.xlsx",
+        "3. PTRI nº3 (ago-2024)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "41_Moldetipo",
+      "mapa_file": "41_Mapa Imputação_Inov.AM_Moldetipo.xlsx",
+      "exec_file": "41_Execução_Inov.AM_Moldetipo.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP9",
+        "Mapa de horas_WP10",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa Investimento",
+        "Execução",
+        "Recebimentos Moldetipo"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_Inov.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 6,
+      "movement_file_count": 6,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 6
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 5,
+        "fpp_movimentos_inov.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_movimentos_Inov.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "46_NM3D",
+      "mapa_file": "46_Mapa Imputação_Inov.AM_NM3D.xlsx",
+      "exec_file": "46_Execução_Inov.AM_NM3D.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP9",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Inv Executados Reprogramação",
+        "Recebimentos",
+        "RH"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (ago-2023)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP6": {
+          "folder": "6. PTRI nº 6 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 10,
+      "movement_file_count": 2,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 8,
+        "fpp_idt_pessoal_alt.rubricas consola.xlsx": 1,
+        "fpp_idt_pessoal_pp3.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (ago-2023)\\1. Amostra\\0.3 Ficheiro PP_ConsolaPRR\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (ago-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_idt_pessoal_Alt.Rubricas Consola.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_PP3.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº 6 (dez-2025)\\1. Amostra\\1.6 Mapas Consola PRR\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº 6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "6. PTRI nº 6 (dez-2025)\\1. Amostra\\1.6 Mapas Consola PRR\\fpp_movimentos.xlsx",
+        "6. PTRI nº 6 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "48_Periplast",
+      "mapa_file": "48_Mapa Imputação_Inov.AM_Periplast.xlsx",
+      "exec_file": "48_Inov.AM_Periplast_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP12",
+        "Mapa de horas_WP5",
+        "Mapa de horas_WP13",
+        "Mapa de horas_WP20",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Faturas",
+        "Detalhe Apuramento",
+        "Recebimentos Periplast",
+        "Recebimentos detalhe"
+      ],
+      "pedido_count": 16,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP10",
+        "PP11",
+        "PP12",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Relatórios Missão - Feiras",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (ago-2023)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP10": {
+          "folder": "10. PTRI nº10 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_IAM.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP11": {
+          "folder": "11. PTRI nº11 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP12": {
+          "folder": "12. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_VF.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (mar-2024)",
+          "pessoal_count": 2,
+          "movement_count": 6,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_VF.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2024)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (set-2024)",
+          "pessoal_count": 3,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_VF.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_periplast.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (mar-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI nº9 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 18,
+      "movement_file_count": 17,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_v1.xlsx": 1,
+        "fpp_idt_pessoal_vi.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 9,
+        "fpp_idt_pessoal_iam.xlsx": 1,
+        "fpp_idt_pessoal_vf.xlsx": 4,
+        "fpp_idt_pessoal_inov.am_periplast.xlsx": 1,
+        "fpp_idt_pessoal_periplast.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 8,
+        "fpp_movimentos_vf.xlsx": 5,
+        "fpp_movimentos_errado.xlsx": 1,
+        "fpp_movimentos_v1.xlsx": 1,
+        "fpp_movimentos_v2.xlsx": 1,
+        "fpp_movimentos_.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (ago-2023)\\0. Documentos Base\\fpp_idt_pessoal_v1.xlsx",
+        "1. PTRI nº1 (ago-2023)\\0. Documentos Base\\fpp_idt_pessoal_vi.xlsx",
+        "1. PTRI nº1 (ago-2023)\\fpp_idt_pessoal.xlsx",
+        "10. PTRI nº10 (dez-2025)\\fpp_idt_pessoal_IAM.xlsx",
+        "11. PTRI nº11 (mar-2026)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_vf.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_movimentos.xlsx",
+        "10. PTRI nº10 (dez-2025)\\fpp_movimentos.xlsx",
+        "11. PTRI nº11 (mar-2026)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos_VF.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_movimentos_Errado.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_movimentos_v1.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_movimentos_v2.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_movimentos_vf.xlsx",
+        "3. PTRI nº3 (mar-2024)\\fpp_movimentos_VF.xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "50_Poço",
+      "mapa_file": "50_Mapa Imputação_Inov.AM_Poço.xlsx",
+      "exec_file": "50_Inov.AM_Poço_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP9",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Detalhe Apuramento",
+        "Faturas",
+        "Incentivo Recebido",
+        "Recebimentos_Poço"
+      ],
+      "pedido_count": 14,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP10",
+        "PP11",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Relatórios Missão - Feiras",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (ago-2023)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx",
+            "fpp_movimentos_Poço.xlsx"
+          ]
+        },
+        "PP10": {
+          "folder": "10. PTRI nº10 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP11": {
+          "folder": "11. PTRI nº11 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (mar-2024)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (set-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_POÇO_PP5.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_POÇO_PP5.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (mar-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI nº9 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 15,
+      "movement_file_count": 13,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 12,
+        "fpp_idt_pessoal_vf.xlsx": 2,
+        "fpp_idt_pessoal_poço_pp5.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 8,
+        "fpp_movimentos_poço.xlsx": 1,
+        "fpp_movimentos_não submetido.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 2,
+        "fpp_movimentos_poço_pp5.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_idt_pessoal.xlsx",
+        "10. PTRI nº10 (dez-2025)\\fpp_idt_pessoal.xlsx",
+        "11. PTRI nº11 (mar-2026)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (mar-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_VF.xlsx",
+        "4. PTRI nº4 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "5. PTRI nº5 (set-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_movimentos.xlsx",
+        "1. PTRI nº1 (ago-2023)\\fpp_movimentos_Poço.xlsx",
+        "10. PTRI nº10 (dez-2025)\\fpp_movimentos.xlsx",
+        "11. PTRI nº11 (mar-2026)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_movimentos_Não Submetido.xlsx",
+        "3. PTRI nº3 (mar-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2024)\\0. Documentos Base\\fpp_movimentos_VF.xlsx",
+        "4. PTRI nº4 (jun-2024)\\fpp_movimentos_vf.xlsx",
+        "5. PTRI nº5 (set-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (set-2024)\\fpp_movimentos_POÇO_PP5.xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "54_Pronum",
+      "mapa_file": "54_Mapa Imputação_Inov.AM_Pronum.xlsx",
+      "exec_file": "54_Execução_Inov.AM_Pronum.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Faturas",
+        "Investimentos",
+        "RH",
+        "Mapa de horas_WP12",
+        "Mapa de horas_WP13",
+        "Mapa de horas_WP19",
+        "Mapa de horas_WP20",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos_Pronum"
+      ],
+      "pedido_count": 5,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos1.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 5,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_Pronum.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI n.º3 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (13).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (10).xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 3,
+        "fpp_idt_pessoal (15).xlsx": 1,
+        "fpp_idt_pessoal (13).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos1.xlsx": 1,
+        "fpp_movimentos2 - cópia.xlsx": 1,
+        "fpp_movimentos_2.xlsx": 1,
+        "fpp_movimentos_aprovado.xlsx": 1,
+        "fpp_movimentos.xlsx": 1,
+        "fpp_movimentos_pronum.xlsx": 1,
+        "fpp_movimentos (13).xlsx": 1,
+        "fpp_movimentos (10).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI n.º3 (dez-2025)\\Amostra\\fpp_idt_pessoal (15).xlsx",
+        "3. PTRI n.º3 (dez-2025)\\fpp_idt_pessoal (13).xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_movimentos1.xlsx",
+        "2. PTRI nº2 (dez-2024)\\0. Documentos Base\\FT\\fpp_movimentos2 - Cópia.xlsx",
+        "2. PTRI nº2 (dez-2024)\\0. Documentos Base\\FT\\fpp_movimentos_2.xlsx",
+        "2. PTRI nº2 (dez-2024)\\0. Documentos Base\\FT\\fpp_movimentos_aprovado.xlsx",
+        "2. PTRI nº2 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2024)\\fpp_movimentos_Pronum.xlsx",
+        "3. PTRI n.º3 (dez-2025)\\Amostra\\fpp_movimentos (13).xlsx",
+        "3. PTRI n.º3 (dez-2025)\\fpp_movimentos (10).xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "55_PTScience",
+      "mapa_file": "55_Mapa Imputação_Inov.AM_PTScience.xlsx",
+      "exec_file": "55_Execução_Inov.AM_PTScience.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP9",
+        "Mapa de horas_WP15",
+        "Mapa de horas_WP20",
+        "Mapa de horas_WP22",
+        "Alterações_RH",
+        "FTE",
+        "Exec. Financeira"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "Investimentos Executados",
+        "Execução",
+        "Recebimentos PTScience"
+      ],
+      "pedido_count": 11,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (mar-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (jun-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI n.º7 (set-2025)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal InovAM.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos InovAm.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI n.º8 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (15).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (14).xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI n.º9 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (21).xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 12,
+      "movement_file_count": 11,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_v1.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 7,
+        "fpp_idt_pessoal_vf.xlsx": 1,
+        "fpp_idt_pessoal (9).xlsx": 1,
+        "fpp_idt_pessoal inovam.xlsx": 1,
+        "fpp_idt_pessoal (15).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 6,
+        "fpp_movimentos_v1.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 1,
+        "fpp_movimentos inovam.xlsx": 1,
+        "fpp_movimentos (14).xlsx": 1,
+        "fpp_movimentos (21).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\0. Documentos Base\\fpp_idt_pessoal_v1.xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (mar-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (jun-2025)\\1. Amostra\\1.4 Mapas Consola PRR\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "7. PTRI n.º7 (set-2025)\\0. Doc. base\\fpp_idt_pessoal (9).xlsx",
+        "7. PTRI n.º7 (set-2025)\\fpp_idt_pessoal InovAM.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_movimentos_v1.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos_vf.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (mar-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (jun-2025)\\1. Amostra\\1.4 Mapas Consola PRR\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (jun-2025)\\fpp_movimentos.xlsx",
+        "7. PTRI n.º7 (set-2025)\\fpp_movimentos InovAm.xlsx",
+        "8. PTRI n.º8 (dez-2025)\\fpp_movimentos (14).xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "56_ScalesOcean",
+      "mapa_file": "56_Mapa Imputação_Inov.AM_Scalesoceans.xlsx",
+      "exec_file": "56_Execução_Inov.AM_Scalesoceans.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "RH",
+        "Investimento",
+        "Mapa de horas_WP12",
+        "Faturas",
+        "FTE",
+        "Alterações_RH",
+        "Exec. Financeira"
+      ],
+      "exec_sheets": [
+        "Investimentos",
+        "Execução",
+        "Execução Reprogramação",
+        "Faturas Imputadas"
+      ],
+      "pedido_count": 10,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal - Cópia.xlsx",
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (mar-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 10,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal - cópia.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 9
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 8
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal - Cópia.xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.7 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (mar-2025)\\1. Amostra\\1.6 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (mar-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_idt_pessoal.xlsx",
+        "7. PTRI nº7 (mar-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (mar-2025)\\1. Amostra\\1.6 Mapas Consola\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (mar-2025)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (set-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_movimentos.xlsx",
+        "7. PTRI nº7 (mar-2026)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "57_Setwin",
+      "mapa_file": "57_Mapa Imputação_Inov.AM_Setwin.xlsx",
+      "exec_file": "57_Execução_Inov.AM_Setwin.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP22",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa de Investimento",
+        "Execução",
+        "Recebimentos Setwin"
+      ],
+      "pedido_count": 11,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos2.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (set-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos3.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (mai-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP9": {
+          "folder": "9. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 9,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 9
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos2.xlsx": 1,
+        "fpp_movimentos3.xlsx": 1,
+        "fpp_movimentos.xlsx": 6
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (set-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\1. Amostra\\0. Ficheiros PP\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (mai-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_idt_pessoal.xlsx",
+        "7. PTRI nº7 (dez-2025)\\fpp_idt_pessoal.xlsx",
+        "8. PTRI nº8 (mar-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "2. PTRI nº2 (jun-2024)\\fpp_movimentos2.xlsx",
+        "3. PTRI nº3 (set-2024)\\fpp_movimentos3.xlsx",
+        "4. PTRI nº4 (dez-2024)\\1. Amostra\\0. Ficheiros PP\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (mai-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_movimentos.xlsx",
+        "7. PTRI nº7 (dez-2025)\\fpp_movimentos.xlsx",
+        "8. PTRI nº8 (mar-2026)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "58_Sival",
+      "mapa_file": "58_Mapa Imputação_Inov.AM_Sival.xlsx",
+      "exec_file": "58_Inov.AM_Sival_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Folha1",
+        "Faturas",
+        "Recebimentos_Sival"
+      ],
+      "pedido_count": 8,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (ago-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mar-2024)",
+          "pessoal_count": 4,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (set-2024)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (mar-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (2).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (1).xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (2).xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRF",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 11,
+      "movement_file_count": 9,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 7,
+        "fpp_idt_pessoal (4).xlsx": 1,
+        "fpp_idt_pessoal (4)_errado.xlsx": 1,
+        "fpp_idt_pessoal (2).xlsx": 2
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 4,
+        "fpp_movimentos_v1.xlsx": 1,
+        "fpp_movimentos (1).xlsx": 2,
+        "fpp_movimentos (2).xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal (4).xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal (4)_Errado.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (set-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (set-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (mar-2025)\\1. Amostra\\1.1. Comprovantes\\fpp_idt_pessoal (2).xlsx",
+        "4. PTRI nº4 (mar-2025)\\fpp_idt_pessoal (2).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mar-2024)\\0. Documentos Base\\fpp_movimentos_v1.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (set-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (mar-2025)\\1. Amostra\\1.1. Comprovantes\\fpp_movimentos (1).xlsx",
+        "4. PTRI nº4 (mar-2025)\\fpp_movimentos (1).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_movimentos (2).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_movimentos (2).xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "59_Sofamóvel",
+      "mapa_file": "59_Mapa Imputação_Inov.AM_Sofamóvel.xlsx",
+      "exec_file": "59_Inov.AM_Sofamóvel_Execução.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "Mapa de horas_WP20",
+        "RH",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Faturas",
+        "RH",
+        "Recebimentos Sofamóvel"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (set-2023)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (13) (1).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (13).xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 9,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5,
+        "fpp_idt_pessoal_vf.xlsx": 2,
+        "fpp_idt_pessoal (15).xlsx": 1,
+        "fpp_idt_pessoal (13) (1).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_vf.xlsx": 3,
+        "fpp_movimentos.xlsx": 3,
+        "fpp_movimentos (13).xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (set-2023)\\1. Amostra\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_vf.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2025)\\Amostra\\fpp_idt_pessoal.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_idt_pessoal (15).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_idt_pessoal (13) (1).xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (set-2023)\\1. Amostra\\fpp_movimentos_vf.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_movimentos_vf.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_movimentos_vf.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2025)\\Amostra\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2025)\\Old\\fpp_movimentos.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_movimentos (13).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_movimentos (13).xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "60_Sorgila",
+      "mapa_file": "60_Mapa Imputação_Inov.AM_Sorgila.xlsx",
+      "exec_file": "60_Mapa Execução_Inov.AM_Sorgila.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Recebimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP17",
+        "Mapa de horas_WP19",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Inv. Executados Candidatura",
+        "Inv. Executados Reprogramação",
+        "Recebimentos",
+        "Faturas Imputadas",
+        "Faturas",
+        "Exec. Financeira"
+      ],
+      "pedido_count": 10,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (set-2023)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_1.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 3,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (set-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP8": {
+          "folder": "8. PTRI nº8",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 11,
+      "movement_file_count": 8,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 8,
+        "fpp_idt_pessoal_v1.xlsx": 1,
+        "fpp_idt_pessoal_vf.xlsx": 2
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_1.xlsx": 2,
+        "fpp_movimentos.xlsx": 3,
+        "fpp_movimentos_vf.xlsx": 2,
+        "fpp_movimentos_.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (set-2023)\\1. Amostra\\fpp_idt_pessoal.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\1. Amostra\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_v1.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_vf.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (set-2023)\\1. Amostra\\fpp_movimentos_1.xlsx",
+        "1. PTRI nº1 (set-2023)\\fpp_movimentos_1.xlsx",
+        "2. PTRI nº2 (dez-2023)\\1. Amostra\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_movimentos_vf.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos_vf.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_movimentos_.xlsx",
+        "6. PTRI nº6 (set-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "unknown",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "62_Takenet",
+      "mapa_file": "62_Mapa Imputação_Inov.AM_Takenet.xlsx",
+      "exec_file": "62_Execução_Inov.AM_Takenet.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP22",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Execução_Reprogramação",
+        "Faturas Imputadas"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mar-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (ago-2024)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_PP3.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jan-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (jan-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 8,
+      "movement_file_count": 7,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 8
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 6,
+        "fpp_movimentos_pp3.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2024)\\1. Amostra\\0.1 Ficheiros ROC\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (ago-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jan-2025)\\1. Amostra\\1.6 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jan-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (jan-2026)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mar-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (ago-2024)\\fpp_movimentos_PP3.xlsx",
+        "4. PTRI nº4 (jan-2025)\\1. Amostra\\1.6 Mapas Consola\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jan-2025)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº6 (jan-2026)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "65_Termolab",
+      "mapa_file": "65_Mapa Imputação_Inov.AM_Termolab.xlsx",
+      "exec_file": "65_Inov.AM_Termolab_Execução Financeira.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Investimentos Executados ",
+        "Faturas",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "FTE",
+        "Alterações_RH",
+        "Exec. Financeira"
+      ],
+      "exec_sheets": [
+        "Capa",
+        "Investimentos",
+        "Investimentos Executados ",
+        "Investimentos Executados Reprog",
+        "Recebimentos",
+        "Faturas Imputadas"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (ago-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (fev-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (ago-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 5,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 5
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 5
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (ago-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (fev-2025)\\1. Amostra\\1.8 Mapas Consola\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (fev-2025)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (ago-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (ago-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (fev-2025)\\1. Amostra\\1.8 Mapas Consola\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (fev-2025)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (ago-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "executed_investments_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "68_Vidromecânica",
+      "mapa_file": "68_Mapa Imputação_Inov.AM_Vidromecânica.xlsx",
+      "exec_file": "68_Execução_Inov.AM_Vidromecânica.xlsx",
+      "mapa_sheets": [],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos Vidromecânica"
+      ],
+      "pedido_count": 6,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mai-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2025)",
+          "pessoal_count": 3,
+          "movement_count": 3,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (6).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (6).xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI n.º4 (dez-2025)",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 4,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 2,
+        "fpp_idt_pessoal (6).xlsx": 2,
+        "fpp_idt_pessoal (4).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 1,
+        "fpp_movimentos (6).xlsx": 2,
+        "fpp_movimentos (5).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (mai-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2025)\\Amostra\\1.4. Ficheiros PP\\fpp_idt_pessoal (6).xlsx",
+        "3. PTRI nº3 (jun-2025)\\fpp_idt_pessoal (6).xlsx",
+        "3. PTRI nº3 (jun-2025)\\old\\fpp_idt_pessoal (4).xlsx"
+      ],
+      "sample_movement_files": [
+        "2. PTRI nº2 (mai-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2025)\\Amostra\\1.4. Ficheiros PP\\fpp_movimentos (6).xlsx",
+        "3. PTRI nº3 (jun-2025)\\fpp_movimentos (6).xlsx",
+        "3. PTRI nº3 (jun-2025)\\old\\fpp_movimentos (5).xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "70_VOID",
+      "mapa_file": "70_Mapa Imputação_Inov.AM_VOID.xlsx",
+      "exec_file": "70_Execução_Inov.AM_VOID.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP22",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução"
+      ],
+      "pedido_count": 6,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 2,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_v2.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (abr-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_v2.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_v2.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 5,
+      "movement_file_count": 4,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_void.xlsx": 1,
+        "fpp_idt_pessoal_vf.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 1,
+        "fpp_idt_pessoal_v2.xlsx": 2
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos_vf.xlsx": 1,
+        "fpp_movimentos_v2.xlsx": 1,
+        "fpp_movimentos.xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\0. Documentos Base\\fpp_idt_pessoal_VOID.xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal_vf.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (abr-2024)\\fpp_idt_pessoal_v2.xlsx",
+        "4. PTRI nº4 (jun-2024)\\fpp_idt_pessoal_v2.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos_vf.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos_v2.xlsx",
+        "3. PTRI nº3 (abr-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2024)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "72_Wiseware",
+      "mapa_file": "72_Mapa Imputação_Inov.AM_Wiseware.xlsx",
+      "exec_file": "72_Execução_Inov.Am_Wiseware.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Investimentos Executados",
+        "Recebimentos Wiseware",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP4",
+        "Mapa de horas_WP22",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa de Investimento",
+        "Execução",
+        "Recebimentos"
+      ],
+      "pedido_count": 10,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (ago-2023)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 4,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 3,
+          "movement_count": 6,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_vf.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos_vf.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7.PTRI nº7 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP8": {
+          "folder": "8. PTRI",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 11,
+      "movement_file_count": 15,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal_errado.xlsx": 1,
+        "fpp_idt_pessoal_versão1.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 6,
+        "fpp_idt_pessoal_vf.xlsx": 2,
+        "fpp_idt_pessoal_wp4.xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 7,
+        "fpp_movimentos_wp22.xlsx": 2,
+        "fpp_movimentos_wp4.xlsx": 3,
+        "fpp_movimentos_v1.xlsx": 1,
+        "fpp_movimentos_vf.xlsx": 2
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (ago-2023)\\0. Documentos Base\\fpp_idt_pessoal_ERRADO.xlsx",
+        "1. PTRI nº1 (ago-2023)\\0. Documentos Base\\fpp_idt_pessoal_Versão1.xlsx",
+        "1. PTRI nº1 (ago-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_vf.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_idt_pessoal_WP4.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal_vf.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (ago-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\Faturas\\fpp_movimentos_WP22.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\Faturas\\fpp_movimentos_WP4.xlsx",
+        "2. PTRI nº2 (dez-2023)\\0. Documentos Base\\fpp_movimentos_v1.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\Faturas_Contab\\fpp_movimentos_WP4.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\fpp_movimentos_vf.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\WP04\\fpp_movimentos_WP4.xlsx",
+        "3. PTRI nº3 (jun-2024)\\0. Documentos Base\\WP22\\fpp_movimentos_WP22.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "73_Vidrimolde",
+      "mapa_file": "73_Mapa Imputação_Inov.AM_Vidrimolde.xlsx",
+      "exec_file": "73_Execução_Inov.AM_Vidrimolde.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP9",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos Vidrimolde"
+      ],
+      "pedido_count": 7,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal1.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (mai-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (3).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos4.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        }
+      },
+      "pessoal_file_count": 6,
+      "movement_file_count": 7,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal1.xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 4,
+        "fpp_idt_pessoal (3).xlsx": 1
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos - is (comentários roc).xlsx": 1,
+        "fpp_movimentos.xlsx": 5,
+        "fpp_movimentos4.xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal1.xlsx",
+        "2. PTRI nº2 (mai-2024)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (jun-2025)\\fpp_idt_pessoal (3).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\0. Documentos Base\\fpp_movimentos - IS (comentários ROC).xlsx",
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (mai-2024)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (jun-2025)\\fpp_movimentos4.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "74_Plácido Roque",
+      "mapa_file": "74_Mapa Imputação_Inov.AM_Plácido Roque.xlsx",
+      "exec_file": "74_Execução_Inov.AM_Plácido Roque.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "RH",
+        "Faturas",
+        "Mapa de horas_WP9",
+        "Mapa de horas_WP10",
+        "Mapa de horas_WP11",
+        "Exec. Financeira",
+        "FTE",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Mapa Investimento",
+        "Execução",
+        "Recebimentos Placido Roque"
+      ],
+      "pedido_count": 9,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (dez-2023)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (jun-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP4": {
+          "folder": "4. PTRI nº4 (dez-2024)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP5": {
+          "folder": "5. PTRI nº5 (jun-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI nº 6 (dez-2025)",
+          "pessoal_count": 1,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos.xlsx"
+          ]
+        },
+        "PP7": {
+          "folder": "7. PTRI nº7",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 6,
+      "movement_file_count": 6,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal.xlsx": 6
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 6
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_idt_pessoal.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_idt_pessoal.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "6. PTRI nº 6 (dez-2025)\\fpp_idt_pessoal.xlsx"
+      ],
+      "sample_movement_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_movimentos.xlsx",
+        "2. PTRI nº2 (dez-2023)\\fpp_movimentos.xlsx",
+        "3. PTRI nº3 (jun-2024)\\fpp_movimentos.xlsx",
+        "4. PTRI nº4 (dez-2024)\\fpp_movimentos.xlsx",
+        "5. PTRI nº5 (jun-2025)\\fpp_movimentos.xlsx",
+        "6. PTRI nº 6 (dez-2025)\\fpp_movimentos.xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    },
+    {
+      "company_folder": "79_MVC",
+      "mapa_file": "79_Mapa Imputação_Inov.AM_MVC.xlsx",
+      "exec_file": "79_Execução_Inov.AM_MVC.xlsx",
+      "mapa_sheets": [
+        "Capa",
+        "Cronograma",
+        "Investimentos",
+        "Faturas",
+        "RH",
+        "Mapa de horas_WP16",
+        "Mapa de horas_WP17",
+        "FTE",
+        "Exec. Financeira",
+        "Alterações_RH"
+      ],
+      "exec_sheets": [
+        "Execução",
+        "Recebimentos MVC"
+      ],
+      "pedido_count": 8,
+      "pedido_keys": [
+        "PP0",
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "pedido_presence": {
+        "PP0": {
+          "folder": "0. Documentos RH",
+          "pessoal_count": 0,
+          "movement_count": 0,
+          "top_level_pessoal": [],
+          "top_level_movements": []
+        },
+        "PP1": {
+          "folder": "1. PTRI nº1 (jun-2023)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal1.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP2": {
+          "folder": "2. PTRI nº2 (jun-2024)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal_errado.xlsx",
+            "fpp_idt_pessoal_v3 (1).xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP3": {
+          "folder": "3. PTRI nº3 (dez-2024)",
+          "pessoal_count": 3,
+          "movement_count": 1,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (2).xlsx",
+            "fpp_idt_pessoal MVC.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP4": {
+          "folder": "4. PTRI n.º4 (jun-2025)",
+          "pessoal_count": 2,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal.xlsx"
+          ],
+          "top_level_movements": []
+        },
+        "PP5": {
+          "folder": "5. PTRI n.º5 (dez-2025)",
+          "pessoal_count": 2,
+          "movement_count": 2,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (13).xlsx"
+          ],
+          "top_level_movements": [
+            "fpp_movimentos (13).xlsx"
+          ]
+        },
+        "PP6": {
+          "folder": "6. PTRI n.º6 (mar-2026)",
+          "pessoal_count": 1,
+          "movement_count": 0,
+          "top_level_pessoal": [
+            "fpp_idt_pessoal (18).xlsx"
+          ],
+          "top_level_movements": []
+        }
+      },
+      "pessoal_file_count": 12,
+      "movement_file_count": 5,
+      "pessoal_name_patterns": {
+        "fpp_idt_pessoal1.xlsx": 1,
+        "fpp_idt_pessoal_errado.xlsx": 1,
+        "fpp_idt_pessoal_v3 (1).xlsx": 1,
+        "fpp_idt_pessoal (2).xlsx": 2,
+        "fpp_idt_pessoal mvc.xlsx": 1,
+        "fpp_idt_pessoal (6).xlsx": 1,
+        "fpp_idt_pessoal.xlsx": 1,
+        "fpp_idt_pessoal_mvc.xlsx": 1,
+        "fpp_idt_pessoal (13).xlsx": 1,
+        "fpp_idt_pessoal (18).xlsx": 2
+      },
+      "movement_name_patterns": {
+        "fpp_movimentos.xlsx": 1,
+        "fpp_movimentos (18).xlsx": 1,
+        "fpp_movimentos (13).xlsx": 1,
+        "fpp_movimentos (19).xlsx": 1,
+        "fpp_movimentos (21).xlsx": 1
+      },
+      "sample_pessoal_files": [
+        "1. PTRI nº1 (jun-2023)\\fpp_idt_pessoal1.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal_errado.xlsx",
+        "2. PTRI nº2 (jun-2024)\\fpp_idt_pessoal_v3 (1).xlsx",
+        "3. PTRI nº3 (dez-2024)\\1. Amostra\\1.1 Comprovantes\\fpp_idt_pessoal (2).xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal (2).xlsx",
+        "3. PTRI nº3 (dez-2024)\\fpp_idt_pessoal MVC.xlsx",
+        "4. PTRI n.º4 (jun-2025)\\Amostra\\fpp_idt_pessoal (6).xlsx",
+        "4. PTRI n.º4 (jun-2025)\\fpp_idt_pessoal.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_idt_pessoal_MVC.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_idt_pessoal (13).xlsx"
+      ],
+      "sample_movement_files": [
+        "3. PTRI nº3 (dez-2024)\\antigos\\fpp_movimentos.xlsx",
+        "5. PTRI n.º5 (dez-2025)\\Amostra\\fpp_movimentos (18).xlsx",
+        "5. PTRI n.º5 (dez-2025)\\fpp_movimentos (13).xlsx",
+        "Amostra\\fpp_movimentos (19).xlsx",
+        "Amostra\\fpp_movimentos (21).xlsx"
+      ],
+      "family": {
+        "exec_structure": "agix_like_execucao_sheet",
+        "has_mapa": true,
+        "has_execucao": true,
+        "has_pessoal": true,
+        "has_movimentos": true,
+        "top_level_pedido_files": false
+      }
+    }
+  ]
+}

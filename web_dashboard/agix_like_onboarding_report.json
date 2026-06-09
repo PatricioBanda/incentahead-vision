@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-06-08T19:54:44",
+  "targets": [
+    "dream_for_it",
+    "glarevision",
+    "hlink",
+    "hrv",
+    "intermolde",
+    "moldetipo",
+    "pronum",
+    "ptscience",
+    "scalesoceans",
+    "setwin",
+    "takenet",
+    "vidrimolde",
+    "wiseware",
+    "vidromecanica",
+    "placido_roque",
+    "void",
+    "mvc"
+  ],
+  "success": [
+    {
+      "key": "dream_for_it",
+      "company_folder": "18_Dream For IT",
+      "periods": [
+        "PP1",
+        "PP3"
+      ],
+      "movement_files": 3,
+      "pessoal_files": 3
+    },
+    {
+      "key": "hlink",
+      "company_folder": "30_Hlink",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8"
+      ],
+      "movement_files": 6,
+      "pessoal_files": 8
+    },
+    {
+      "key": "hrv",
+      "company_folder": "31_HRV",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "movement_files": 4,
+      "pessoal_files": 5
+    },
+    {
+      "key": "moldetipo",
+      "company_folder": "41_Moldetipo",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "movement_files": 6,
+      "pessoal_files": 6
+    },
+    {
+      "key": "setwin",
+      "company_folder": "57_Setwin",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7"
+      ],
+      "movement_files": 7,
+      "pessoal_files": 8
+    },
+    {
+      "key": "takenet",
+      "company_folder": "62_Takenet",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4"
+      ],
+      "movement_files": 6,
+      "pessoal_files": 6
+    },
+    {
+      "key": "void",
+      "company_folder": "70_VOID",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4"
+      ],
+      "movement_files": 4,
+      "pessoal_files": 4
+    },
+    {
+      "key": "pronum",
+      "company_folder": "54_Pronum",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP2",
+        "PP3"
+      ],
+      "movement_files": 2,
+      "pessoal_files": 2
+    },
+    {
+      "key": "ptscience",
+      "company_folder": "55_PTScience",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9"
+      ],
+      "movement_files": 6,
+      "pessoal_files": 6
+    },
+    {
+      "key": "wiseware",
+      "company_folder": "72_Wiseware",
+      "periods": [],
+      "movement_files": 7,
+      "pessoal_files": 7
+    },
+    {
+      "key": "placido_roque",
+      "company_folder": "74_Plácido Roque",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "movement_files": 6,
+      "pessoal_files": 6
+    },
+    {
+      "key": "vidrimolde",
+      "company_folder": "73_Vidrimolde",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5"
+      ],
+      "movement_files": 4,
+      "pessoal_files": 4
+    },
+    {
+      "key": "mvc",
+      "company_folder": "79_MVC",
+      "periods": [
+        "PP1",
+        "PP2",
+        "PP3",
+        "PP4",
+        "PP5",
+        "PP6"
+      ],
+      "movement_files": 1,
+      "pessoal_files": 3
+    }
+  ],
+  "failed": [
+    {
+      "key": "glarevision",
+      "company_folder": "28_Glarevision",
+      "reason": "File is not a zip file"
+    },
+    {
+      "key": "intermolde",
+      "company_folder": "34_Intermolde",
+      "reason": "invalid literal for int() with base 10: ''"
+    },
+    {
+      "key": "scalesoceans",
+      "company_folder": null,
+      "reason": "missing mapa/exec file mapping"
+    },
+    {
+      "key": "vidromecanica",
+      "company_folder": "68_Vidromecânica",
+      "reason": "File is not a zip file"
+    }
+  ]
+}

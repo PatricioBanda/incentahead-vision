@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large local caches and copied source files
+web_dashboard/_source_cache/
+web_dashboard/*.xlsx
+web_dashboard/*.xls
+web_dashboard/*.msg
+
+# Local generated database artifacts
+data_platform/duckdb/*.duckdb
+
+# Optional runtime/generated outputs that can be rebuilt locally
+web_dashboard/dashboard-data.js
+

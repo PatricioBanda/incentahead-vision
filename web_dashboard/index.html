@@ -1,0 +1,243 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>INOV.AM AGIX Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section id="workspaceShell" class="workspace-shell">
+        <div class="workspace-head">
+          <p class="eyebrow">Portfolio workspace</p>
+          <h1>Execution Control Center</h1>
+          <p class="meta">Choose a company, then a project, validate the source paths, and load the dashboard.</p>
+        </div>
+
+        <section class="panel workspace-panel" id="companyStep">
+          <div class="panel-head">
+            <div>
+              <h2>1. Companies</h2>
+              <p class="small-meta">Start by choosing the company you want to inspect.</p>
+            </div>
+          </div>
+          <div id="companyGrid" class="company-grid"></div>
+        </section>
+
+        <section class="panel workspace-panel" id="projectStep">
+          <div class="panel-head">
+            <div>
+              <h2>2. Projects</h2>
+              <p class="small-meta">Projects are grouped by funding program so the navigation stays clean as we add more.</p>
+            </div>
+          </div>
+          <div id="projectRows" class="project-rows"></div>
+        </section>
+
+        <section class="panel workspace-panel" id="sourceStep">
+          <div class="panel-head">
+            <div>
+              <h2>3. Source Setup</h2>
+              <p class="small-meta">Confirm the file and folder sources before loading the dashboard.</p>
+            </div>
+          </div>
+          <div class="source-layout">
+            <div class="source-fields">
+              <label class="source-field">
+                <span>Mapa file</span>
+                <input id="sourceMapa" type="text" readonly />
+                <div class="source-control-row">
+                  <button id="pickSourceMapa" type="button" class="picker-button">Choose file</button>
+                  <input id="sourceMapaPicker" class="picker-input" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
+                </div>
+                <small id="sourceMapaHint" class="source-hint"></small>
+              </label>
+              <label class="source-field">
+                <span>Execução file</span>
+                <input id="sourceExecucao" type="text" readonly />
+                <div class="source-control-row">
+                  <button id="pickSourceExecucao" type="button" class="picker-button">Choose file</button>
+                  <input id="sourceExecucaoPicker" class="picker-input" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
+                </div>
+                <small id="sourceExecucaoHint" class="source-hint"></small>
+              </label>
+              <label class="source-field">
+                <span>Pessoal path</span>
+                <input id="sourcePessoal" type="text" readonly />
+                <div class="source-control-row">
+                  <button id="pickSourcePessoal" type="button" class="picker-button" hidden>Choose folder</button>
+                </div>
+                <small id="sourcePessoalHint" class="source-hint"></small>
+              </label>
+              <label class="source-field">
+                <span>Movimentos path</span>
+                <input id="sourceMovimentos" type="text" readonly />
+                <div class="source-control-row">
+                  <button id="pickSourceMovimentos" type="button" class="picker-button" hidden>Choose folder</button>
+                </div>
+                <small id="sourceMovimentosHint" class="source-hint"></small>
+              </label>
+            </div>
+            <div class="source-actions">
+              <button id="useSuggestedSourcesButton" type="button" class="secondary-action">Use suggested sources</button>
+              <button id="validateSourcesButton" type="button" class="primary-action">Validate paths</button>
+              <button id="loadDashboardButton" type="button" class="secondary-action" disabled>Load dashboard</button>
+              <p id="sourceValidationMessage" class="upload-meta">Fill the source paths and validate before loading the dashboard.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="dashboardShell" class="dashboard-shell" hidden>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Project control dashboard</p>
+          <h1 id="projectName">INOV.AM</h1>
+          <p id="projectMeta" class="meta"></p>
+        </div>
+        <div class="status">
+          <button id="backToWorkspaceButton" type="button" class="secondary-action compact-action">Back to workspace</button>
+          <label class="status-label">
+            <span>Company</span>
+            <select id="datasetSelect"></select>
+          </label>
+          <label class="status-label upload-label">
+            <span>Add workbook</span>
+            <input id="workbookUpload" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
+          </label>
+          <button id="uploadWorkbookButton" type="button" class="upload-button">Add To Dashboard</button>
+          <p id="uploadMeta" class="upload-meta">Upload another Excel workbook to add it as a selectable company.</p>
+          <p id="lastUploadTime" class="upload-meta">No uploaded workbook yet.</p>
+          <span>Source</span>
+          <strong id="sourceFile"></strong>
+        </div>
+      </header>
+
+      <section class="kpis" id="kpis"></section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>RH Eligible vs Executed by WP</h2>
+          <span id="executionRate"></span>
+        </div>
+        <div id="wpCompare" class="chart tall"></div>
+      </section>
+
+      <section class="panel focus-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Collaborator Hours by Month</h2>
+            <p class="small-meta">Filter by person and WP to see how project time is distributed along the project calendar.</p>
+          </div>
+          <div class="filters">
+            <label>
+              Person
+              <select id="personFilter"></select>
+            </label>
+            <label>
+              Project/WP
+              <select id="wpFilter"></select>
+            </label>
+            <label>
+              Year
+              <select id="yearFilter"></select>
+            </label>
+            <label>
+              From month
+              <select id="fromMonthFilter"></select>
+            </label>
+            <label>
+              Until month
+              <select id="untilMonthFilter"></select>
+            </label>
+          </div>
+        </div>
+        <div class="summary-strip" id="timeSummary"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>People x Month Matrix</h2>
+          <span id="matrixMeta"></span>
+        </div>
+        <div class="table-wrap matrix-wrap">
+          <table id="peopleMatrix"></table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head compact-head">
+          <div>
+            <h2>Approved vs Executed by Rubrica</h2>
+            <span id="rubricaChartMeta"></span>
+          </div>
+          <div class="filters">
+            <label>
+              Pedido de pagamento
+              <select id="movementFileFilter"></select>
+            </label>
+          </div>
+        </div>
+        <div id="rubricaCompare" class="chart tall"></div>
+      </section>
+
+      <section class="panel" id="validationSection">
+        <div class="panel-head compact-head">
+          <div>
+            <h2>Validation Control Panel</h2>
+            <span id="validationMeta"></span>
+          </div>
+        </div>
+        <div class="validation-primary">
+          <div class="validation-card validation-card-guide">
+            <div class="validation-card-head">
+              <div class="validation-card-title"><h3>ExecuÃ§Ã£o</h3></div>
+              <p>Comparison against the control workbook.</p>
+            </div>
+            <div class="table-wrap validation-wrap">
+              <table id="validationSummaryTable" class="validation-table"></table>
+            </div>
+          </div>
+        </div>
+        <div class="validation-grid validation-grid-pair">
+          <div class="validation-card">
+            <div class="validation-card-head">
+              <div class="validation-card-title"><h3>Pessoal</h3></div>
+              <p>RH support that should point to the ExecuÃ§Ã£o values.</p>
+            </div>
+            <div class="table-wrap validation-wrap">
+              <table id="validationRhTable" class="validation-table"></table>
+            </div>
+          </div>
+          <div class="validation-card">
+            <div class="validation-card-head">
+              <div class="validation-card-title"><h3>Mapa</h3></div>
+            </div>
+            <div class="table-wrap validation-wrap">
+              <div id="validationSourceTable" class="validation-composite"></div>
+            </div>
+          </div>
+        </div>
+        <div class="validation-primary">
+          <div class="validation-card">
+            <div class="validation-card-head">
+              <div class="validation-card-title"><h3>Movimentos</h3></div>
+              <p>Non-RH support behind the ExecuÃ§Ã£o totals.</p>
+            </div>
+            <div class="table-wrap validation-wrap">
+                            <div id="movementReferenceTable" class="validation-reference-block"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      </section>
+    </main>
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
+    <script src="dashboard-data.js"></script>
+    <script src="inovam_validation_status.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
+
+

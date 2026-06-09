@@ -1,0 +1,710 @@
+{
+  "defaultKey": "agix",
+  "defaults": {
+    "investmentRules": {
+      "sheetName": "Investimentos",
+      "startRow": 9,
+      "wpColumnIndex": 1,
+      "tipologiaColumnIndex": 2,
+      "rubricaColumnIndex": 4,
+      "idtTipologiaValue": "IDT",
+      "personnelRubricaValue": "Custos com pessoal",
+      "lineDisplayMode": "analytic",
+      "eligibleValue": {
+        "mode": "original_only",
+        "originalColumnIndex": 6,
+        "changedColumnIndex": 14
+      }
+    },
+    "hourRules": {
+      "sheetPrefix": "Mapa de horas_WP",
+      "labelColumnIndex": 1,
+      "valueStartColumnIndex": 2,
+      "valueEndColumnIndex": 59,
+      "yearLabel": "Ano",
+      "monthHeaderContains": "calend",
+      "eligibleRowContains": "valor eleg",
+      "activityPrefix": "Atividade",
+      "personDetection": [
+        "ag_code_name",
+        "plain_name_before_ano"
+      ],
+      "blockedLabels": [
+        "WP 1",
+        "WP 4",
+        "WP 5",
+        "WP 9",
+        "WP 10",
+        "WP 11",
+        "WP 12",
+        "WP 13",
+        "WP 14",
+        "WP 15",
+        "WP 16",
+        "WP 17",
+        "WP 18",
+        "WP 19",
+        "WP 20",
+        "WP 21",
+        "WP 22",
+        "Total",
+        "Total ",
+        "Taxa imputaÃ§Ã£o",
+        "Taxa SS",
+        "SalÃ¡rio base",
+        "Valor ElegÃ­vel",
+        "Horas trabalhÃ¡veis",
+        "Faltas",
+        "Ano"
+      ]
+    },
+    "movementRules": {
+      "enabled": false,
+      "filePattern": "**/fpp_movimentos*.xlsx",
+      "sheetName": "Mapa",
+      "referenceSheetName": "ReferÃªncias",
+      "dataStartRow": 5,
+      "dateField": "doc_data",
+      "executedField": "cert_val_eleg",
+      "fallbackExecutedField": "doc_val_eleg"
+    }
+  },
+  "datasets": [
+    {
+      "key": "agix",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\03_Agix\\03_Mapa ImputaÃ§Ã£o_Inov.AM_Agix.xlsx",
+      "investmentRules": {
+        "lineDisplayMode": "visible_changed_else_blank",
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      },
+      "executionRules": {
+        "source": ".\\03_Execucao_Inov_AM_Agix_working.xlsx",
+        "sheetName": "ExecuÃ§Ã£o",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio",
+          "description": "Use the comparable execution columns after Custos Indiretos and before Taxa de apoio for validation."
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true,
+        "manifestPath": ".\\agix_file_map.json",
+        "auditMatrix": {
+          "valueField": "doc_val_inv",
+          "description": "Use the Investimento column from fpp_movimentos in the Movimentos audit matrix."
+        },
+        "executionComparison": {
+          "groupBy": "rubrica",
+          "description": "Group movement support by rubrica before comparing against ExecuÃƒÂ§ÃƒÂ£o."
+        },
+        "rubricaOrderGroups": {
+          "Ativos corpÃƒÂ³reos": [
+            8,
+            227,
+            236
+          ]
+        },
+        "personnelWpOrderRanges": [
+          {
+            "wp": "WP9",
+            "min": 0,
+            "max": 199
+          },
+          {
+            "wp": "WP1",
+            "min": 200,
+            "max": 221
+          },
+          {
+            "wp": "WP19",
+            "min": 222,
+            "max": 229
+          },
+          {
+            "wp": "WP20",
+            "min": 230,
+            "max": 999
+          }
+        ],
+        "wpOrderRanges": [
+          {
+            "wp": "WP1",
+            "min": 0,
+            "max": 199
+          },
+          {
+            "wp": "WP9",
+            "min": 200,
+            "max": 221
+          },
+          {
+            "wp": "WP19",
+            "min": 222,
+            "max": 229
+          },
+          {
+            "wp": "WP20",
+            "min": 230,
+            "max": 999
+          }
+        ]
+      }
+    },
+    {
+      "key": "amberfragment",
+      "source": "C:\\Users\\Lenovo\\Downloads\\04_Mapa ImputaÃ§Ã£o_Inov.AM_Amberfragment.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      }
+    },
+    {
+      "key": "amcubed",
+      "source": "C:\\Users\\Lenovo\\Documents\\Incentahead vision\\web_dashboard\\_source_cache\\05_AMCubed\\05_AMCubed_Mapa.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\Documents\\Incentahead vision\\web_dashboard\\_source_cache\\05_AMCubed\\05_AMCubed_Execucao.xlsx",
+        "sheetName": "Investimentos Executados",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "direct_period_column"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true,
+        "personnelWpOrderRanges": [
+          {
+            "wp": "WP11",
+            "min": 378,
+            "max": 382
+          },
+          {
+            "wp": "WP14",
+            "min": 383,
+            "max": 387
+          },
+          {
+            "wp": "WP16",
+            "min": 388,
+            "max": 392
+          },
+          {
+            "wp": "WP17",
+            "min": 393,
+            "max": 397
+          },
+          {
+            "wp": "WP18",
+            "min": 398,
+            "max": 402
+          },
+          {
+            "wp": "WP19",
+            "min": 403,
+            "max": 407
+          },
+          {
+            "wp": "WP21",
+            "min": 408,
+            "max": 412
+          }
+        ],
+        "wpOrderRanges": [
+          {
+            "wp": "WP11",
+            "min": 379,
+            "max": 381
+          },
+          {
+            "wp": "WP14",
+            "min": 384,
+            "max": 386
+          },
+          {
+            "wp": "WP16",
+            "min": 389,
+            "max": 391
+          },
+          {
+            "wp": "WP17",
+            "min": 394,
+            "max": 396
+          },
+          {
+            "wp": "WP18",
+            "min": 399,
+            "max": 401
+          },
+          {
+            "wp": "WP19",
+            "min": 404,
+            "max": 406
+          },
+          {
+            "wp": "WP21",
+            "min": 409,
+            "max": 411
+          }
+        ]
+      }
+    },
+    {
+      "key": "campotec",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\10_Campotec\\10_Mapa ImputaÃ§Ã£o_Inov.AM_Campotec.xlsx"
+    },
+    {
+      "key": "dream_for_it",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\18_Dream For IT\\18_Mapa Imputação_Inov.AM_Dream For IT_v2.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\18_Dream For IT\\18_Execução_Inov.AM_Dream For IT.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true,
+        "dedupeMode": "invoice_order_amount_date"
+      }
+    },
+    {
+      "key": "dreamplas",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\19_Dreamplas\\19_Mapa ImputaÃ§Ã£o_Inov.AM_Dreamplas.xlsx"
+    },
+    {
+      "key": "farmi",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\25_Farmi\\25_Mapa ImputaÃ§Ã£o_Inov.AM_Farmi.xlsx"
+    },
+    {
+      "key": "betaotech",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\26_BetÃ£otech\\26_Mapa ImputaÃ§Ã£o_Inov.AM_FMM&G.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      }
+    },
+    {
+      "key": "gameiros",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\27_Gameiros\\27_Mapa ImputaÃ§Ã£o_Inov.AM_Gameiros.xlsx"
+    },
+    {
+      "key": "glarevision",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\28_Glarevision\\28_Mapa Imputação_Inov.AM_Glarevision.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\28_Glarevision\\28_Execução_Inov.AM_Glarevision.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "hlink",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\30_Hlink\\30_Mapa Imputação_Inov.AM_Hlink.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\30_Hlink\\30_Execução_Inov.AM_Hlink.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true,
+        "dedupeMode": "invoice_order_amount_date"
+      }
+    },
+    {
+      "key": "hrv",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\31_HRV\\31_Mapa Imputação_Inov.AM_HRV.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      },
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\31_HRV\\31_Execução_Inov.AM_HRV.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "icercal",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\32_Icercal\\32_Mapa ImputaÃ§Ã£o_Inov.AM_Icercal.xlsx"
+    },
+    {
+      "key": "intermolde",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\34_Intermolde\\34_Mapa Imputação_Inov.AM_Intermolde.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      },
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\34_Intermolde\\34_Execução_Inov.AM_Intermolde.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "lcr",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\37_LCR\\37_Mapa ImputaÃ§Ã£o_Inov.AM_LCR.xlsx"
+    },
+    {
+      "key": "mendes_rodrigues",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\39_Mendes&Rodrigues\\39_Mapa ImputaÃ§Ã£o_Inov.AM_M&R.xlsx"
+    },
+    {
+      "key": "mendesinov",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\40_MendesInov\\40_Mapa ImputaÃ§Ã£o_Inov.AM_MendesInov.xlsx"
+    },
+    {
+      "key": "moldetipo",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\41_Moldetipo\\41_Mapa Imputação_Inov.AM_Moldetipo.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      },
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\41_Moldetipo\\41_Execução_Inov.AM_Moldetipo.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "nm3d",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\46_NM3D\\46_Mapa ImputaÃ§Ã£o_Inov.AM_NM3D.xlsx"
+    },
+    {
+      "key": "periplast",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\48_Periplast\\48_Mapa ImputaÃ§Ã£o_Inov.AM_Periplast.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      }
+    },
+    {
+      "key": "poco",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\50_PoÃ§o\\50_Mapa ImputaÃ§Ã£o_Inov.AM_PoÃ§o.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      }
+    },
+    {
+      "key": "scalesoceans",
+      "source": "C:\\Users\\Lenovo\\Downloads\\56_Mapa ImputaÃ§Ã£o_Inov.AM_Scalesoceans.xlsx",
+      "investmentRules": {
+        "sheetName": "Investimento"
+      }
+    },
+    {
+      "key": "setwin",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\57_Setwin\\57_Mapa Imputação_Inov.AM_Setwin.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\57_Setwin\\57_Execução_Inov.AM_Setwin.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "sival",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\58_Sival\\58_Mapa ImputaÃ§Ã£o_Inov.AM_Sival.xlsx"
+    },
+    {
+      "key": "sofamovel",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\59_SofamÃ³vel\\59_Mapa ImputaÃ§Ã£o_Inov.AM_SofamÃ³vel.xlsx"
+    },
+    {
+      "key": "sorgila",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\60_Sorgila\\60_Mapa ImputaÃ§Ã£o_Inov.AM_Sorgila.xlsx"
+    },
+    {
+      "key": "takenet",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\62_Takenet\\62_Mapa Imputação_Inov.AM_Takenet.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\62_Takenet\\62_Execução_Inov.AM_Takenet.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "termolab",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\65_Termolab\\65_Mapa ImputaÃ§Ã£o_Inov.AM_Termolab.xlsx"
+    },
+    {
+      "key": "vidromecanica",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\68_Vidromecânica\\68_Mapa Imputação_Inov.AM_Vidromecânica.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\68_Vidromecânica\\68_Execução_Inov.AM_Vidromecânica.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "void",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\70_VOID\\70_Mapa Imputação_Inov.AM_VOID.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\70_VOID\\70_Execução_Inov.AM_VOID.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "pronum",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\54_Pronum\\54_Mapa Imputação_Inov.AM_Pronum.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\54_Pronum\\54_Execução_Inov.AM_Pronum.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "ptscience",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\55_PTScience\\55_Mapa Imputação_Inov.AM_PTScience.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\55_PTScience\\55_Execução_Inov.AM_PTScience.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "wiseware",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\72_Wiseware\\72_Mapa Imputação_Inov.AM_Wiseware.xlsx",
+      "investmentRules": {
+        "eligibleValue": {
+          "mode": "prefer_changed_else_original"
+        }
+      },
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\72_Wiseware\\72_Execução_Inov.Am_Wiseware.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "placido_roque",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\74_Plácido Roque\\74_Mapa Imputação_Inov.AM_Plácido Roque.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\74_Plácido Roque\\74_Execução_Inov.AM_Plácido Roque.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "vidrimolde",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\73_Vidrimolde\\73_Mapa Imputação_Inov.AM_Vidrimolde.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\73_Vidrimolde\\73_Execução_Inov.AM_Vidrimolde.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    },
+    {
+      "key": "mvc",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\79_MVC\\79_Mapa Imputação_Inov.AM_MVC.xlsx",
+      "executionRules": {
+        "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\79_MVC\\79_Execução_Inov.AM_MVC.xlsx",
+        "sheetName": "Execução",
+        "headerRow": 6,
+        "subheaderRow": 7,
+        "dataStartRow": 8,
+        "wpColumn": 2,
+        "rubricaColumn": 5,
+        "comparisonBasis": {
+          "mode": "columns_between_custos_indiretos_and_taxa_apoio"
+        },
+        "thresholdWarn": 0.01,
+        "thresholdError": 0.02
+      },
+      "movementRules": {
+        "enabled": true
+      }
+    }
+  ]
+}
