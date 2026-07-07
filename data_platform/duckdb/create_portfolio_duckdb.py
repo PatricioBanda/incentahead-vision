@@ -1,5 +1,6 @@
 import json
 import re
+import hashlib
 from collections import OrderedDict
 from datetime import datetime
 from pathlib import Path
@@ -92,6 +93,7 @@ def clear_tables(con: duckdb.DuckDBPyConnection):
         "DELETE FROM core.programs",
         "DELETE FROM raw.dashboard_company_payloads",
         "DELETE FROM raw.workbook_rule_payloads",
+        "DELETE FROM core.investment_exclusion_logs",
     ]
     for sql in deletes:
         con.execute(sql)
@@ -345,6 +347,23 @@ def load_to_duckdb():
                     display_amount,
                     json.dumps(metadata, ensure_ascii=False),
                 ],
+            )
+
+        exclusion_log = payload.get("audit", {}).get("investmentExclusionLog", [])
+        for entry in exclusion_log:
+            con.execute(
+                """
+                INSERT INTO core.investment_exclusion_logs
+                (exclusion_id, workbook_id, wp_code, reason, raw_row_data)
+                VALUES (?, ?, ?, ?, ?)
+                """,
+                [
+                    id_for("exclusion", company_key, entry.get("reason", "unknown"), hashlib.md5(str(entry.get("row_data")).encode()).hexdigest()[:12]),
+                    workbook_id,
+                    entry.get("wp"),
+                    entry.get("reason"),
+                    json.dumps(entry.get("row_data"), ensure_ascii=False)
+                ]
             )
 
         for record in payload["time"].get("records", []):

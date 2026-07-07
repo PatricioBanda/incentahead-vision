@@ -191,6 +191,15 @@ CREATE TABLE IF NOT EXISTS core.document_extractions (
   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
+CREATE TABLE IF NOT EXISTS core.investment_exclusion_logs (
+  exclusion_id VARCHAR PRIMARY KEY,
+  workbook_id VARCHAR NOT NULL REFERENCES core.workbooks(workbook_id),
+  wp_code VARCHAR,
+  reason VARCHAR NOT NULL,
+  raw_row_data JSON,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
 CREATE OR REPLACE VIEW mart.vw_company_kpis AS
 SELECT
   pc.project_company_id,

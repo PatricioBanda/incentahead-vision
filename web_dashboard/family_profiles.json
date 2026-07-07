@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "rootPath": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução",
+  "skipFolderPatterns": [
+    "^0[_.]?\\s*analises",
+    "^0[_.]?\\s*base$",
+    "nao acompanhamos",
+    "minutas",
+    "antigas",
+    "modelo",
+    "attachments",
+    "empresas sem projetos",
+    "^dossier",
+    "^controlo",
+    "comunicac",
+    "novos colaboradores",
+    "novas contratacoes"
+  ],
+  "phaseFolderPatterns": {
+    "candidatura": "candidatura",
+    "decisao": "decis",
+    "pedidos_pagamento": "pedidos de pagamento",
+    "execucao": "^\\d*\\.?\\s*execucao",
+    "alteracoes": "pedidos de alteracao",
+    "publicitacao": "publicita",
+    "controlo": "acoes de controlo|acompanhamento",
+    "encerramento": "encerramento"
+  },
+  "families": [
+    {
+      "familyId": "pt2020",
+      "label": "PT2020",
+      "program": "PT2020",
+      "rootSubpath": ["1. PT2020"],
+      "structure": "phase_company",
+      "levels": ["programType"],
+      "pedidosSubpathHints": ["pedidos de pagamento"],
+      "flatExecutionAllowed": false,
+      "allowPartnerLevel": true,
+      "expectedCompanySources": ["MAPA"],
+      "expectedPedidoSources": ["EXECUCAO", "COMPROVANTES"],
+      "buildSupport": null
+    },
+    {
+      "familyId": "pt2030",
+      "label": "PT2030",
+      "program": "PT2030",
+      "rootSubpath": ["3. PT2030"],
+      "structure": "phase_company",
+      "levels": ["programType"],
+      "pedidosSubpathHints": ["pedidos de pagamento"],
+      "flatExecutionAllowed": false,
+      "allowPartnerLevel": true,
+      "expectedCompanySources": ["MAPA"],
+      "expectedPedidoSources": ["EXECUCAO", "COMPROVANTES"],
+      "buildSupport": null
+    },
+    {
+      "familyId": "prr_direct",
+      "label": "PRR (direct projects)",
+      "program": "PRR",
+      "rootSubpath": ["2. PRR"],
+      "structure": "phase_company",
+      "levels": ["programType"],
+      "excludeLevelFolders": ["agendas mobilizadoras"],
+      "pedidosSubpathHints": ["pedidos de pagamento"],
+      "flatExecutionAllowed": true,
+      "allowPartnerLevel": true,
+      "expectedCompanySources": ["MAPA"],
+      "expectedPedidoSources": ["COMPROVANTES"],
+      "buildSupport": null
+    },
+    {
+      "familyId": "prr_agendas",
+      "label": "PRR Agendas Mobilizadoras",
+      "program": "PRR",
+      "line": "Agendas Mobilizadoras",
+      "rootSubpath": ["2. PRR", "Agendas Mobilizadoras"],
+      "structure": "agenda_consortium",
+      "levels": ["agenda"],
+      "companySubpathHints": ["execu", "pedidos de pagamento intercalares"],
+      "expectedCompanySources": ["MAPA", "EXECUCAO", "PESSOAL"],
+      "expectedPedidoSources": ["COMPROVANTES", "DOCUMENTOS_BASE", "AMOSTRA"],
+      "buildSupport": { "branches": ["INOV.AM"], "builder": "inovam_auto" }
+    },
+    {
+      "familyId": "pessoal_hub",
+      "label": "Afetação Pessoal (central hub)",
+      "program": "HUB",
+      "rootSubpath": ["0. Afetação Pessoal Empresas"],
+      "structure": "pessoal_hub",
+      "expectedCompanySources": ["PESSOAL"]
+    }
+  ]
+}

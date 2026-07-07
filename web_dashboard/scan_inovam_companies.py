@@ -42,17 +42,18 @@ def pedido_key_from_name(name: str) -> str | None:
 
 def classify_exec_structure(sheet_names: list[str]) -> str:
     normalized = {s.strip().lower() for s in sheet_names}
-    if "execução" in normalized or "execucao" in normalized:
+    if any("execu" in s for s in normalized):
         return "agix_like_execucao_sheet"
-    if "investimentos executados" in normalized:
+    if any("investimentos executados" in s for s in normalized):
         return "executed_investments_sheet"
     return "unknown"
 
 
 def summarize_company(company_dir: Path) -> dict:
     root_files = list(company_dir.glob("*.xlsx"))
-    mapa = next((p for p in root_files if "mapa imput" in p.name.lower()), None)
-    exec_file = next((p for p in root_files if "execu" in p.name.lower()), None)
+    # More robust file matching
+    mapa = next((p for p in root_files if any(k in p.name.lower() for k in ["mapa imput", "mapa de imput", "mapa_imput"]) and "~$" not in p.name), None)
+    exec_file = next((p for p in root_files if any(k in p.name.lower() for k in ["execu", "exec_"]) and "~$" not in p.name), None)
 
     pedido_dirs = sorted([p for p in company_dir.iterdir() if p.is_dir() and pedido_key_from_name(p.name)])
     pessoal_files = sorted(company_dir.rglob("fpp_idt_pessoal*.xlsx"))
@@ -73,7 +74,8 @@ def summarize_company(company_dir: Path) -> dict:
         mf = list(pedido_dir.rglob("fpp_movimentos*.xlsx"))
         pedido_presence[key] = {
             "folder": pedido_dir.name,
-            "pessoal_count": len(pf),
+            "has_pessoal": len(pf) > 0,
+            "has_movements": len(mf) > 0,
             "movement_count": len(mf),
             "top_level_pessoal": [p.name for p in pedido_dir.glob("fpp_idt_pessoal*.xlsx")],
             "top_level_movements": [p.name for p in pedido_dir.glob("fpp_movimentos*.xlsx")],
@@ -85,6 +87,7 @@ def summarize_company(company_dir: Path) -> dict:
         "has_execucao": exec_file is not None,
         "has_pessoal": bool(pessoal_files),
         "has_movimentos": bool(movement_files),
+        "wp_sheets_count": len([s for s in mapa_sheets if "Mapa de horas_WP" in s]),
         "top_level_pedido_files": all(
             info["top_level_pessoal"] or info["top_level_movements"] for info in pedido_presence.values()
         ),

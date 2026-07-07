@@ -72,7 +72,7 @@
   "datasets": [
     {
       "key": "agix",
-      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.ExecuÃ§Ã£o\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. ExecuÃ§Ã£o\\5.3 Pedidos de Pagamento Intercalares\\03_Agix\\03_Mapa ImputaÃ§Ã£o_Inov.AM_Agix.xlsx",
+      "source": "C:\\Users\\Lenovo\\OneDrive - INCENTAHEAD CONSULTING, UNIPESSOAL LDA\\INCENTAHEAD - Documentos 1\\4.Projetos\\4.3.Execução\\2. PRR\\Agendas Mobilizadoras\\INOV.AM\\5. Execução\\5.3 Pedidos de Pagamento Intercalares\\03_Agix\\03_Mapa Imputação_Inov.AM_Agix.xlsx",
       "investmentRules": {
         "lineDisplayMode": "visible_changed_else_blank",
         "eligibleValue": {
@@ -81,7 +81,7 @@
       },
       "executionRules": {
         "source": ".\\03_Execucao_Inov_AM_Agix_working.xlsx",
-        "sheetName": "ExecuÃ§Ã£o",
+        "sheetName": "Execução",
         "headerRow": 6,
         "subheaderRow": 7,
         "dataStartRow": 8,
@@ -103,10 +103,10 @@
         },
         "executionComparison": {
           "groupBy": "rubrica",
-          "description": "Group movement support by rubrica before comparing against ExecuÃƒÂ§ÃƒÂ£o."
+          "description": "Group movement support by rubrica before comparing against Execução."
         },
         "rubricaOrderGroups": {
-          "Ativos corpÃƒÂ³reos": [
+          "Ativos corpóreos": [
             8,
             227,
             236

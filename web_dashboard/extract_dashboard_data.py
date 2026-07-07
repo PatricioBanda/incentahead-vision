@@ -1,4 +1,4 @@
-﻿from collections import defaultdict
+from collections import defaultdict
 from datetime import datetime
 from json import dump, load
 from pathlib import Path
@@ -277,30 +277,33 @@ def find_investment_layout(ws, invest_rule):
 
     labels = [normalize_label(value) for value in header_values]
 
-    def idx_of(target):
-        target = normalize_label(target)
+    def find_col(aliases):
+        normalized_aliases = [normalize_label(a) for a in aliases]
         for idx, label in enumerate(labels):
-            if label == target:
+            if any(alias in label for alias in normalized_aliases):
                 return idx
         return None
 
-    eligible_label = normalize_label("Investimento Elegível")
-    eligible_exact = [idx for idx, label in enumerate(labels) if label == eligible_label]
-    eligible_contains = [idx for idx, label in enumerate(labels) if label.startswith(eligible_label)]
-
-    original_idx = eligible_exact[0] if eligible_exact else (eligible_contains[0] if eligible_contains else invest_rule.get("eligibleValue", {}).get("originalColumnIndex"))
-    changed_idx = eligible_exact[1] if len(eligible_exact) > 1 else invest_rule.get("eligibleValue", {}).get("changedColumnIndex")
+    # Discover indices based on common aliases
+    wp_idx = find_col(["wp", "ativid", "work pack"])
+    tipo_idx = find_col(["tipologia", "tipo"])
+    subtipo_idx = find_col(["subtipo"])
+    rubrica_idx = find_col(["rubrica"])
+    desc_idx = find_col(["descri", "item", "designa"])
+    
+    # Find eligible columns (often two: original and revised)
+    eligible_indices = [idx for idx, label in enumerate(labels) if "eleg" in label and "invest" in label]
+    original_idx = eligible_indices[0] if eligible_indices else invest_rule.get("eligibleValue", {}).get("originalColumnIndex")
+    changed_idx = eligible_indices[1] if len(eligible_indices) > 1 else invest_rule.get("eligibleValue", {}).get("changedColumnIndex")
 
     layout = {
         "headerRow": header_row,
         "startRow": header_row + 1,
-        "wpColumnIndex": idx_of("wp") if idx_of("wp") is not None else invest_rule.get("wpColumnIndex"),
-        "tipologiaColumnIndex": idx_of("tipologia") if idx_of("tipologia") is not None else invest_rule.get("tipologiaColumnIndex"),
-        "subtipoColumnIndex": idx_of("subtipo") if idx_of("subtipo") is not None else invest_rule.get("subtipoColumnIndex"),
-        "rubricaColumnIndex": idx_of("rubrica") if idx_of("rubrica") is not None else invest_rule.get("rubricaColumnIndex"),
-        "descriptionColumnIndex": idx_of("descrição do investimento")
-        if idx_of("descrição do investimento") is not None
-        else (idx_of("descricao do investimento") if idx_of("descricao do investimento") is not None else invest_rule.get("descriptionColumnIndex")),
+        "wpColumnIndex": wp_idx if wp_idx is not None else invest_rule.get("wpColumnIndex"),
+        "tipologiaColumnIndex": tipo_idx if tipo_idx is not None else invest_rule.get("tipologiaColumnIndex"),
+        "subtipoColumnIndex": subtipo_idx if subtipo_idx is not None else invest_rule.get("subtipoColumnIndex"),
+        "rubricaColumnIndex": rubrica_idx if rubrica_idx is not None else invest_rule.get("rubricaColumnIndex"),
+        "descriptionColumnIndex": desc_idx if desc_idx is not None else invest_rule.get("descriptionColumnIndex"),
         "eligibleValue": dict(invest_rule["eligibleValue"]),
     }
     layout["eligibleValue"]["originalColumnIndex"] = original_idx
@@ -326,6 +329,7 @@ def build_investment_details(ws, rule):
     idt_eligible_by_rubrica = defaultdict(float)
     idt_rows = []
     all_rows = []
+    exclusion_log = []
 
     for row in ws.iter_rows(min_row=invest_rule["startRow"], values_only=True):
         wp = clean(row[wp_col])
@@ -335,6 +339,14 @@ def build_investment_details(ws, rule):
         display_eligible = display_eligible_value(row, invest_rule["eligibleValue"], line_display_mode)
         subtipo = str(clean(row[subtipo_col])) if subtipo_col is not None and subtipo_col < len(row) and row[subtipo_col] is not None else ""
         description = str(clean(row[desc_col])) if desc_col is not None and desc_col < len(row) and row[desc_col] is not None else ""
+
+        # Audit log for skipped rows (e.g., missing WP or zero eligible amount)
+        if not wp:
+            exclusion_log.append({"type": "investment_row", "reason": "missing_wp", "row_data": list(row)})
+        elif not display_eligible:
+            exclusion_log.append({"type": "investment_row", "reason": "zero_eligible_after_mode", "wp": wp, "row_data": list(row)})
+        
+        # Only process rows that have a WP and a non-zero eligible amount for display
         if wp and display_eligible:
             all_rows.append(
                 {
@@ -346,6 +358,7 @@ def build_investment_details(ws, rule):
                     "eligible": round(display_eligible, 2),
                 }
             )
+        # IDT-specific processing (can be separate from display logic)
         if wp and tipologia == idt_value:
             idt_eligible_by_wp[wp] += eligible
             idt_eligible_by_rubrica[rubrica] += eligible
@@ -363,7 +376,7 @@ def build_investment_details(ws, rule):
         if wp and tipologia == idt_value and rubrica == personnel_value:
             rh_eligible_by_wp[wp] += eligible
 
-    return idt_eligible_by_wp, rh_eligible_by_wp, idt_eligible_by_rubrica, idt_rows, all_rows
+    return idt_eligible_by_wp, rh_eligible_by_wp, idt_eligible_by_rubrica, idt_rows, all_rows, exclusion_log
 
 
 def normalize_investment_signature(tipologia, subtipo, rubrica):
@@ -812,7 +825,10 @@ def movement_record_key(row, executed_amount, date_value, dedupe_mode="full"):
 def movement_field_indexes():
     return {
         "inv_ordem": 3,
+        "doc_desc": 5,
+        "doc_nr": 7,
         "doc_data": 8,
+        "doc_supplier": 11,
         "doc_val_inv": 14,
         "doc_val_eleg": 15,
         "ff_data": 19,
@@ -905,6 +921,9 @@ def parse_movement_files(paths, order_maps_by_path, signature_candidates, projec
                       "docEligible": round(doc_eligible, 2),
                       "certEligible": round(cert_eligible, 2),
                       "orderNumber": order_number,
+                      "description": clean(row[field_indexes["doc_desc"]]),
+                      "documentNumber": clean(row[field_indexes["doc_nr"]]),
+                      "supplier": clean(row[field_indexes["doc_supplier"]]),
                       "pedido": pedido,
                       "sourceFile": clean(path.parent.name),
                   }
@@ -1258,8 +1277,11 @@ def build_dataset(rule):
     source_access = workbook_access_path(source)
     wb = openpyxl.load_workbook(source_access, data_only=True, read_only=True)
 
-    invest = wb[rule["investmentRules"]["sheetName"]]
-    idt_eligible_by_wp, rh_eligible_by_wp, idt_eligible_by_rubrica, idt_rows, all_rows = build_investment_details(invest, rule)
+    invest_sheet_name = find_sheet_name(wb, rule["investmentRules"]["sheetName"])
+    if not invest_sheet_name:
+        raise ValueError(f"Could not find Investment sheet matching '{rule['investmentRules']['sheetName']}'")
+    invest = wb[invest_sheet_name]
+    idt_eligible_by_wp, rh_eligible_by_wp, idt_eligible_by_rubrica, idt_rows, all_rows, investment_exclusion_log = build_investment_details(invest, rule)
     approved_by_wp_rubrica = defaultdict(float)
     for row in all_rows:
         approved_by_wp_rubrica[(row["wp"], row["rubrica"])] += row["eligible"]
@@ -1565,4 +1587,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

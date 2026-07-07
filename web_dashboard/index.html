@@ -1,243 +1,413 @@
-﻿<!doctype html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>INOV.AM AGIX Dashboard</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Incentahead Vision - Analyst Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#00449a",
+              "primary-container": "#075bc7",
+              "on-primary": "#ffffff",
+              "primary-fixed": "#d8e2ff",
+              "primary-fixed-dim": "#afc6ff",
+              "on-primary-container": "#cedbff",
+              "on-primary-fixed-variant": "#004397",
+              surface: "#f7f9fc",
+              "surface-container-low": "#f2f4f7",
+              "surface-container": "#eceef1",
+              "surface-container-high": "#e6e8eb",
+              "surface-variant": "#e0e3e6",
+              "card-surface": "#ffffff",
+              "inverse-surface": "#2d3133",
+              outline: "#727785",
+              "outline-variant": "#c2c6d5",
+              "on-surface": "#191c1e",
+              "on-surface-variant": "#424753",
+              "on-tertiary-container": "#d3dce7",
+              "status-success": "#107c10",
+              "status-warning": "#d83b01",
+              "status-error": "#a4262c",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              "data-table": ["JetBrains Mono", "monospace"],
+            },
+            fontSize: {
+              "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "600" }],
+              "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+              "headline-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }],
+              "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }],
+              "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }],
+              "data-table": ["13px", { lineHeight: "20px", fontWeight: "400" }],
+              "data-label": ["11px", { lineHeight: "14px", fontWeight: "500" }],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="console.css?v=20260703-2" />
   </head>
-  <body>
-    <main class="shell">
-      <section id="workspaceShell" class="workspace-shell">
-        <div class="workspace-head">
-          <p class="eyebrow">Portfolio workspace</p>
-          <h1>Execution Control Center</h1>
-          <p class="meta">Choose a company, then a project, validate the source paths, and load the dashboard.</p>
+  <body class="bg-surface text-on-surface font-display antialiased">
+    <div class="flex h-screen w-full overflow-hidden">
+      <!-- Sidebar -->
+      <aside class="w-64 shrink-0 bg-inverse-surface flex flex-col py-6">
+        <div class="px-5 mb-8 flex items-center gap-3">
+          <div class="w-8 h-8 rounded bg-primary-container flex items-center justify-center text-on-primary shrink-0">
+            <span class="material-symbols-outlined" style="font-size: 20px">account_tree</span>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-headline-sm font-extrabold text-on-primary-container tracking-tight leading-tight">Incentahead Vision</h1>
+            <p class="text-data-label font-data-table text-on-tertiary-container uppercase mt-0.5">Analyst Console</p>
+          </div>
         </div>
 
-        <section class="panel workspace-panel" id="companyStep">
-          <div class="panel-head">
-            <div>
-              <h2>1. Companies</h2>
-              <p class="small-meta">Start by choosing the company you want to inspect.</p>
-            </div>
-          </div>
-          <div id="companyGrid" class="company-grid"></div>
-        </section>
+        <div class="px-5 mb-6">
+          <button
+            id="backToWorkspaceButton"
+            type="button"
+            class="w-full py-2 bg-primary-container text-on-primary text-label-md rounded hover:bg-primary transition-colors flex items-center justify-center gap-2"
+          >
+            <span class="material-symbols-outlined" style="font-size: 16px">folder_open</span>
+            Switch Project
+          </button>
+        </div>
 
-        <section class="panel workspace-panel" id="projectStep">
-          <div class="panel-head">
-            <div>
-              <h2>2. Projects</h2>
-              <p class="small-meta">Projects are grouped by funding program so the navigation stays clean as we add more.</p>
-            </div>
-          </div>
-          <div id="projectRows" class="project-rows"></div>
-        </section>
+        <nav class="flex-1 px-3" aria-label="Console navigation">
+          <ul class="flex flex-col gap-1">
+            <li>
+              <button
+                type="button"
+                data-tab="health"
+                disabled
+                class="tab-link w-full flex items-center gap-3 px-3 py-2 rounded text-on-tertiary-container hover:text-white hover:bg-primary-container/20 transition-colors text-body-sm font-medium border-l-4 border-transparent disabled:opacity-40 disabled:cursor-not-allowed text-left"
+              >
+                <span class="material-symbols-outlined">analytics</span>
+                Project Health
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                data-tab="overview"
+                disabled
+                class="tab-link w-full flex items-center gap-3 px-3 py-2 rounded text-on-tertiary-container hover:text-white hover:bg-primary-container/20 transition-colors text-body-sm font-medium border-l-4 border-transparent disabled:opacity-40 disabled:cursor-not-allowed text-left"
+              >
+                <span class="material-symbols-outlined">dashboard</span>
+                Company Overview
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                data-tab="integrity"
+                disabled
+                class="tab-link w-full flex items-center gap-3 px-3 py-2 rounded text-on-tertiary-container hover:text-white hover:bg-primary-container/20 transition-colors text-body-sm font-medium border-l-4 border-transparent disabled:opacity-40 disabled:cursor-not-allowed text-left"
+              >
+                <span class="material-symbols-outlined">check_circle</span>
+                Data Integrity
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                data-tab="map"
+                disabled
+                class="tab-link w-full flex items-center gap-3 px-3 py-2 rounded text-on-tertiary-container hover:text-white hover:bg-primary-container/20 transition-colors text-body-sm font-medium border-l-4 border-transparent disabled:opacity-40 disabled:cursor-not-allowed text-left"
+              >
+                <span class="material-symbols-outlined">map</span>
+                Execution Map
+              </button>
+            </li>
+          </ul>
+        </nav>
 
-        <section class="panel workspace-panel" id="sourceStep">
-          <div class="panel-head">
-            <div>
-              <h2>3. Source Setup</h2>
-              <p class="small-meta">Confirm the file and folder sources before loading the dashboard.</p>
+        <div class="px-3 pt-4 border-t border-surface-variant/20">
+          <ul class="flex flex-col gap-1">
+            <li>
+              <span class="flex items-center gap-3 px-3 py-2 text-on-tertiary-container/70 text-body-sm font-medium">
+                <span class="material-symbols-outlined">settings</span>
+                Settings
+              </span>
+            </li>
+            <li>
+              <span class="flex items-center gap-3 px-3 py-2 text-on-tertiary-container/70 text-body-sm font-medium">
+                <span class="material-symbols-outlined">help</span>
+                Support
+              </span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main -->
+      <main class="flex-1 flex flex-col h-full min-w-0 overflow-hidden">
+        <header class="shrink-0 bg-card-surface border-b border-outline-variant px-6 py-3 flex items-center justify-between gap-4 z-10">
+          <div class="min-w-0">
+            <h1 id="projectName" class="text-headline-md text-on-surface truncate">Incentahead Vision</h1>
+            <p id="projectMeta" class="text-body-sm text-on-surface-variant truncate"></p>
+            <strong id="sourceFile" class="text-data-label font-data-table text-outline block truncate"></strong>
+          </div>
+          <div id="dashboardHeaderControls" class="flex items-center gap-3 flex-wrap justify-end" hidden>
+            <label class="flex items-center gap-2 text-label-md text-on-surface-variant uppercase">
+              Company
+              <select id="datasetSelect" class="console-select"></select>
+            </label>
+            <label class="flex items-center gap-2 text-label-md text-on-surface-variant uppercase">
+              Add workbook
+              <input id="workbookUpload" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" class="text-body-sm" />
+            </label>
+            <button id="uploadWorkbookButton" type="button" class="console-button is-primary">Sync Workbook</button>
+            <div class="w-full text-right">
+              <p id="uploadMeta" class="upload-meta">Upload another Excel workbook to add it as a selectable company.</p>
+              <p id="lastUploadTime" class="upload-meta">No uploaded workbook yet.</p>
             </div>
           </div>
-          <div class="source-layout">
-            <div class="source-fields">
-              <label class="source-field">
-                <span>Mapa file</span>
-                <input id="sourceMapa" type="text" readonly />
-                <div class="source-control-row">
-                  <button id="pickSourceMapa" type="button" class="picker-button">Choose file</button>
-                  <input id="sourceMapaPicker" class="picker-input" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
+        </header>
+
+        <div class="flex-1 overflow-y-auto custom-scrollbar">
+          <!-- Workspace view -->
+          <section id="workspaceShell" class="p-6 max-w-[1440px] mx-auto w-full">
+            <div class="mb-4 flex items-end justify-between gap-4 flex-wrap">
+              <div>
+                <p class="text-label-md text-primary uppercase">Portfolio workspace</p>
+                <h2 class="text-headline-lg text-on-surface">Company Portfolio</h2>
+                <p class="text-body-sm text-on-surface-variant">Choose a program to explore its projects and companies.</p>
+              </div>
+              <div class="portfolio-header-tools">
+                <input id="portfolioSearch" type="search" placeholder="Search any company..." class="console-select portfolio-search" />
+                <div class="refresh-menu-wrap">
+                  <button type="button" id="refreshMenuButton" class="console-button">
+                    <span class="material-symbols-outlined" style="font-size: 16px">sync</span>
+                    Refresh data
+                    <span id="refreshBadge" class="refresh-badge" hidden></span>
+                  </button>
+                  <div id="refreshPanel" class="refresh-panel" hidden>
+                    <div class="refresh-panel-section">
+                      <span class="level-kicker">Rescan folders</span>
+                      <div class="refresh-panel-actions">
+                        <button type="button" id="scanAllButton" class="console-button is-primary">Scan all</button>
+                        <button type="button" class="console-button" data-scan-family="pt2020">PT2020</button>
+                        <button type="button" class="console-button" data-scan-family="pt2030">PT2030</button>
+                        <button type="button" class="console-button" data-scan-family="prr_direct">PRR direct</button>
+                        <button type="button" class="console-button" data-scan-family="prr_agendas">PRR Agendas</button>
+                        <button type="button" class="console-button" data-scan-family="pessoal_hub">RH hub</button>
+                      </div>
+                      <div id="scanTimestamps" class="scan-timestamps"></div>
+                      <div id="scanProgress" class="scan-progress" hidden></div>
+                    </div>
+                    <div class="refresh-panel-section">
+                      <span class="level-kicker">Name review</span>
+                      <div id="portfolioUnresolved"></div>
+                    </div>
+                    <p id="portfolioStatusMessage" class="upload-meta"></p>
+                  </div>
                 </div>
-                <small id="sourceMapaHint" class="source-hint"></small>
-              </label>
-              <label class="source-field">
-                <span>Execução file</span>
-                <input id="sourceExecucao" type="text" readonly />
-                <div class="source-control-row">
-                  <button id="pickSourceExecucao" type="button" class="picker-button">Choose file</button>
-                  <input id="sourceExecucaoPicker" class="picker-input" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
+              </div>
+            </div>
+
+            <nav id="portfolioBreadcrumb" class="breadcrumb" aria-label="Portfolio navigation"></nav>
+
+            <div id="portfolioLevel"></div>
+
+            <div id="companyView" hidden></div>
+          </section>
+
+          <!-- Dashboard view -->
+          <section id="dashboardShell" class="p-6 max-w-[1440px] mx-auto w-full" hidden>
+            <!-- Tab: Project Health -->
+            <section data-tab-panel="health">
+              <section class="kpis" id="kpis"></section>
+
+              <section class="panel">
+                <div class="panel-head">
+                  <h2>RH Eligible vs Executed by WP</h2>
+                  <span id="executionRate" class="panel-meta font-data-table"></span>
                 </div>
-                <small id="sourceExecucaoHint" class="source-hint"></small>
-              </label>
-              <label class="source-field">
-                <span>Pessoal path</span>
-                <input id="sourcePessoal" type="text" readonly />
-                <div class="source-control-row">
-                  <button id="pickSourcePessoal" type="button" class="picker-button" hidden>Choose folder</button>
+                <div id="wpCompare" class="chart"></div>
+              </section>
+
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Data Integrity Summary</h2>
+                    <p class="small-meta">Worst discrepancy per source. Open Data Integrity for the full control panel.</p>
+                  </div>
+                  <button type="button" data-tab-jump="integrity" class="console-button">
+                    View Data Integrity
+                    <span class="material-symbols-outlined" style="font-size: 16px">arrow_forward</span>
+                  </button>
                 </div>
-                <small id="sourcePessoalHint" class="source-hint"></small>
-              </label>
-              <label class="source-field">
-                <span>Movimentos path</span>
-                <input id="sourceMovimentos" type="text" readonly />
-                <div class="source-control-row">
-                  <button id="pickSourceMovimentos" type="button" class="picker-button" hidden>Choose folder</button>
+                <div id="validationHealthCards" class="validation-health-grid"></div>
+              </section>
+            </section>
+
+            <!-- Tab: Execution Map -->
+            <section data-tab-panel="map" hidden>
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Collaborator Hours by Month</h2>
+                    <p class="small-meta">Filter by person and WP to see how project time is distributed along the project calendar.</p>
+                  </div>
+                  <div class="filters">
+                    <label>
+                      Person
+                      <select id="personFilter"></select>
+                    </label>
+                    <label>
+                      Project/WP
+                      <select id="wpFilter"></select>
+                    </label>
+                    <label>
+                      Year
+                      <select id="yearFilter"></select>
+                    </label>
+                    <label>
+                      From month
+                      <select id="fromMonthFilter"></select>
+                    </label>
+                    <label>
+                      Until month
+                      <select id="untilMonthFilter"></select>
+                    </label>
+                  </div>
                 </div>
-                <small id="sourceMovimentosHint" class="source-hint"></small>
-              </label>
-            </div>
-            <div class="source-actions">
-              <button id="useSuggestedSourcesButton" type="button" class="secondary-action">Use suggested sources</button>
-              <button id="validateSourcesButton" type="button" class="primary-action">Validate paths</button>
-              <button id="loadDashboardButton" type="button" class="secondary-action" disabled>Load dashboard</button>
-              <p id="sourceValidationMessage" class="upload-meta">Fill the source paths and validate before loading the dashboard.</p>
-            </div>
-          </div>
-        </section>
-      </section>
+                <div class="summary-strip" id="timeSummary"></div>
+              </section>
 
-      <section id="dashboardShell" class="dashboard-shell" hidden>
-      <header class="topbar">
-        <div>
-          <p class="eyebrow">Project control dashboard</p>
-          <h1 id="projectName">INOV.AM</h1>
-          <p id="projectMeta" class="meta"></p>
-        </div>
-        <div class="status">
-          <button id="backToWorkspaceButton" type="button" class="secondary-action compact-action">Back to workspace</button>
-          <label class="status-label">
-            <span>Company</span>
-            <select id="datasetSelect"></select>
-          </label>
-          <label class="status-label upload-label">
-            <span>Add workbook</span>
-            <input id="workbookUpload" type="file" accept=".xlsx,.xlsm,.xlsb,.xls" />
-          </label>
-          <button id="uploadWorkbookButton" type="button" class="upload-button">Add To Dashboard</button>
-          <p id="uploadMeta" class="upload-meta">Upload another Excel workbook to add it as a selectable company.</p>
-          <p id="lastUploadTime" class="upload-meta">No uploaded workbook yet.</p>
-          <span>Source</span>
-          <strong id="sourceFile"></strong>
-        </div>
-      </header>
+              <section class="panel">
+                <div class="panel-head">
+                  <h2>People x Month Matrix</h2>
+                  <span id="matrixMeta" class="panel-meta font-data-table"></span>
+                </div>
+                <div class="table-wrap matrix-wrap">
+                  <table id="peopleMatrix"></table>
+                </div>
+              </section>
+            </section>
 
-      <section class="kpis" id="kpis"></section>
+            <!-- Tab: Company Overview -->
+            <section data-tab-panel="overview" hidden>
+              <section class="panel">
+                <div class="panel-head">
+                  <div>
+                    <h2>Approved vs Executed by Rubrica</h2>
+                    <span id="rubricaChartMeta" class="panel-meta"></span>
+                  </div>
+                  <div class="filters">
+                    <label>
+                      Pedido de pagamento
+                      <select id="movementFileFilter"></select>
+                    </label>
+                  </div>
+                </div>
+                <div id="rubricaCompare" class="chart"></div>
+              </section>
+            </section>
 
-      <section class="panel">
-        <div class="panel-head">
-          <h2>RH Eligible vs Executed by WP</h2>
-          <span id="executionRate"></span>
-        </div>
-        <div id="wpCompare" class="chart tall"></div>
-      </section>
+            <!-- Tab: Data Integrity -->
+            <section data-tab-panel="integrity" hidden>
+              <section class="panel" id="validationSection">
+                <div class="panel-head">
+                  <div>
+                    <h2>Validation Control Panel</h2>
+                    <span id="validationMeta" class="panel-meta"></span>
+                  </div>
+                </div>
 
-      <section class="panel focus-panel">
-        <div class="panel-head">
-          <div>
-            <h2>Collaborator Hours by Month</h2>
-            <p class="small-meta">Filter by person and WP to see how project time is distributed along the project calendar.</p>
-          </div>
-          <div class="filters">
-            <label>
-              Person
-              <select id="personFilter"></select>
-            </label>
-            <label>
-              Project/WP
-              <select id="wpFilter"></select>
-            </label>
-            <label>
-              Year
-              <select id="yearFilter"></select>
-            </label>
-            <label>
-              From month
-              <select id="fromMonthFilter"></select>
-            </label>
-            <label>
-              Until month
-              <select id="untilMonthFilter"></select>
-            </label>
-          </div>
-        </div>
-        <div class="summary-strip" id="timeSummary"></div>
-      </section>
+                <div class="panel-body">
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h2>Execução</h2>
+                        <p class="small-meta">Comparison against the control workbook.</p>
+                      </div>
+                    </div>
+                    <div class="table-wrap">
+                      <table id="validationSummaryTable" class="validation-table"></table>
+                    </div>
+                  </section>
 
-      <section class="panel">
-        <div class="panel-head">
-          <h2>People x Month Matrix</h2>
-          <span id="matrixMeta"></span>
-        </div>
-        <div class="table-wrap matrix-wrap">
-          <table id="peopleMatrix"></table>
-        </div>
-      </section>
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h2>Pessoal</h2>
+                        <p class="small-meta">RH support that should point to the Execução values.</p>
+                      </div>
+                    </div>
+                    <div class="table-wrap">
+                      <table id="validationRhTable" class="validation-table"></table>
+                    </div>
+                  </section>
 
-      <section class="panel">
-        <div class="panel-head compact-head">
-          <div>
-            <h2>Approved vs Executed by Rubrica</h2>
-            <span id="rubricaChartMeta"></span>
-          </div>
-          <div class="filters">
-            <label>
-              Pedido de pagamento
-              <select id="movementFileFilter"></select>
-            </label>
-          </div>
-        </div>
-        <div id="rubricaCompare" class="chart tall"></div>
-      </section>
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h2>Mapa</h2>
+                      </div>
+                    </div>
+                    <div class="table-wrap">
+                      <div id="validationSourceTable" class="validation-composite"></div>
+                    </div>
+                  </section>
 
-      <section class="panel" id="validationSection">
-        <div class="panel-head compact-head">
-          <div>
-            <h2>Validation Control Panel</h2>
-            <span id="validationMeta"></span>
-          </div>
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h2>Investment Exclusion Log</h2>
+                        <p class="small-meta">Details of investment rows that were excluded during processing.</p>
+                      </div>
+                    </div>
+                    <div class="table-wrap">
+                      <div id="exclusionLogTable" class="validation-composite"></div>
+                    </div>
+                  </section>
+
+                  <section class="panel">
+                    <div class="panel-head">
+                      <div>
+                        <h2>Movimentos</h2>
+                        <p class="small-meta">Non-RH support behind the Execução totals.</p>
+                      </div>
+                    </div>
+                    <div class="table-wrap">
+                      <div id="movementReferenceTable" class="validation-reference-block"></div>
+                    </div>
+                  </section>
+                </div>
+              </section>
+            </section>
+          </section>
         </div>
-        <div class="validation-primary">
-          <div class="validation-card validation-card-guide">
-            <div class="validation-card-head">
-              <div class="validation-card-title"><h3>ExecuÃ§Ã£o</h3></div>
-              <p>Comparison against the control workbook.</p>
-            </div>
-            <div class="table-wrap validation-wrap">
-              <table id="validationSummaryTable" class="validation-table"></table>
-            </div>
-          </div>
-        </div>
-        <div class="validation-grid validation-grid-pair">
-          <div class="validation-card">
-            <div class="validation-card-head">
-              <div class="validation-card-title"><h3>Pessoal</h3></div>
-              <p>RH support that should point to the ExecuÃ§Ã£o values.</p>
-            </div>
-            <div class="table-wrap validation-wrap">
-              <table id="validationRhTable" class="validation-table"></table>
-            </div>
-          </div>
-          <div class="validation-card">
-            <div class="validation-card-head">
-              <div class="validation-card-title"><h3>Mapa</h3></div>
-            </div>
-            <div class="table-wrap validation-wrap">
-              <div id="validationSourceTable" class="validation-composite"></div>
-            </div>
-          </div>
-        </div>
-        <div class="validation-primary">
-          <div class="validation-card">
-            <div class="validation-card-head">
-              <div class="validation-card-title"><h3>Movimentos</h3></div>
-              <p>Non-RH support behind the ExecuÃ§Ã£o totals.</p>
-            </div>
-            <div class="table-wrap validation-wrap">
-                            <div id="movementReferenceTable" class="validation-reference-block"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-      </section>
-    </main>
+      </main>
+    </div>
+
     <script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
-    <script src="dashboard-data.js"></script>
-    <script src="inovam_validation_status.js"></script>
-    <script src="app.js"></script>
+    <script src="dashboard-data.js?v=20260702-4"></script>
+    <script src="inovam_validation_status.js?v=20260702-4"></script>
+    <script type="module" src="app.js?v=20260703-2"></script>
   </body>
 </html>
-
-
